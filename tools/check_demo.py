@@ -62,11 +62,9 @@ def check_grid(grid, definitions):
 
 
 def main():
+    mod = ET.parse(ROOT / "Mod/Data/ArcadeCarpets.sbc")
     definitions = {
-        b.findtext("Id/SubtypeId"): b
-        for b in ET.parse(ROOT / "Mod/Data/ArcadeCarpets.sbc").findall(
-            "CubeBlocks/Definition"
-        )
+        b.findtext("Id/SubtypeId"): b for b in mod.findall("CubeBlocks/Definition")
     }
     checkpoint = ET.parse(DEMO / "Sandbox.sbc")
     config = ET.parse(DEMO / "Sandbox_config.sbc")
@@ -90,14 +88,29 @@ def main():
     assert {g.findtext("GridSizeEnum") for g in (large, small)} == {"Large", "Small"}
     for grid in (large, small):
         check_grid(grid, definitions)
-    for slots in checkpoint.findall(".//Slots"):
-        items = [s.find("Data/DefinitionId").get("Subtype") for s in slots]
-        assert (
-            len(set(items)) == 9
-            and set(items[:8]) <= definitions.keys()
-            and items[8] == "LargeBlockArmorBlock"
-        )
-    print("PASS offline player, mod and toolbar")
+    primary = {
+        g.find("Blocks/Block").get("Subtype")
+        for g in mod.findall("BlockVariantGroups/BlockVariantGroup")
+    }
+    toolbars = checkpoint.findall(".//Slots")
+    assert len(toolbars) == 2
+    layouts = []
+    for slots in toolbars:
+        items = {}
+        for slot in slots:
+            index = int(slot.findtext("Index"))
+            assert 0 <= index < 27 and index not in items
+            assert slot.find("Data").get(TYPE) == "MyObjectBuilder_ToolbarItemCubeBlock"
+            item = slot.find("Data/DefinitionId")
+            assert item.get("Type") == "MyObjectBuilder_CubeBlock"
+            items[index] = item.get("Subtype")
+        assert items.pop(8) == "LargeBlockArmorBlock"
+        assert set(items.values()) == primary and len(items) == len(primary) == 22
+        for index, name in items.items():
+            assert ("Bowling" if index % 9 < 4 else "Laser") in name
+        layouts.append(items)
+    assert layouts[0] == layouts[1]
+    print("PASS offline player, mod and 22 toolbar groups across three pages")
 
 
 if __name__ == "__main__":

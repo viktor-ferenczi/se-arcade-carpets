@@ -180,9 +180,30 @@ def main():
     assert sorted(
         b.get("Subtype") for g in groups for b in g.findall("Blocks/Block")
     ) == sorted(blocks)
-    assert sorted(s.text for s in root.findall(".//ItemIds/string")) == sorted(
-        "CubeBlock/" + k for k in blocks
-    )
+    categories = root.findall("CategoryClasses/Category")
+    assert len(categories) == len({c.findtext("Name") for c in categories}) == 11
+    by_group = {
+        g.find("Id").get("Subtype"): [
+            b.get("Subtype") for b in g.findall("Blocks/Block")
+        ]
+        for g in groups
+    }
+    for category in categories:
+        name = category.findtext("Name")
+        assert name == category.findtext("Id/SubtypeId")
+        kind = name.removeprefix("ArcadeCarpets")
+        members = []
+        for pattern in ("Bowling", "Laser"):
+            variants = by_group[f"ArcadeCarpets{pattern}{kind}Group"]
+            assert variants[0].endswith("Large")
+            assert all(k.startswith(f"ArcadeCarpets{pattern}{kind}") for k in variants)
+            assert [k[:-5] for k in variants if k.endswith("Large")] == [
+                k[:-5] for k in variants if k.endswith("Small")
+            ]
+            members.extend("CubeBlock/" + k for k in variants)
+        assert sorted(s.text for s in category.findall("ItemIds/string")) == sorted(
+            members
+        )
     remaining = set(blocks)
     for block in blocks.values():
         assert block.findall("MountPoints/MountPoint")

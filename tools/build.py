@@ -77,20 +77,24 @@ def main():
     )
     blocks = add(root, "CubeBlocks")
     variants = add(root, "BlockVariantGroups")
-    category = add(
-        add(root, "CategoryClasses"),
-        "Category",
-        {"xsi:type": "MyObjectBuilder_GuiBlockCategoryDefinition"},
-    )
-    ident = add(category, "Id")
-    add(ident, "TypeId").text = "GuiBlockCategoryDefinition"
-    add(ident, "SubtypeId").text = "ArcadeCarpets"
-    add(category, "DisplayName").text = "Arcade Carpets"
-    add(category, "Name").text = "ArcadeCarpets"
-    items = add(category, "ItemIds")
+    categories = add(root, "CategoryClasses")
     for kind, height in KINDS.items():
         options = list(piece_options(kind))
         piece = re.sub(r"(?<!^)([A-Z])", r" \1", kind)
+        name = "ArcadeCarpets" + kind
+        category = add(
+            categories,
+            "Category",
+            {"xsi:type": "MyObjectBuilder_GuiBlockCategoryDefinition"},
+        )
+        ident = add(category, "Id")
+        add(ident, "TypeId").text = "GuiBlockCategoryDefinition"
+        add(ident, "SubtypeId").text = name
+        add(category, "Name").text = name
+        add(category, "DisplayName").text = (
+            "Arcade Carpets - " + piece + ("" if piece.endswith("s") else "s")
+        )
+        items = add(category, "ItemIds")
         groups = {}
         for pattern in prints:
             group = add(variants, "BlockVariantGroup")

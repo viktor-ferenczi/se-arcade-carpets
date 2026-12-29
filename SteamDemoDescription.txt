@@ -14,6 +14,12 @@ Fly over two platforms in an Empty World and see every Arcade Carpets piece befo
 [/list]
 
 [h2]Try your own layout[/h2]
-The world starts in offline Creative mode with your jetpack on. Toolbar slots [b]1–4[/b] hold Bowling pieces and [b]5–8[/b] hold Laser pieces. Scroll to change size. Slot [b]9[/b] holds light armor.
+The world starts in offline Creative mode with your jetpack on. Each toolbar group uses one slot. Scroll to change size or shape. Bowling starts at slot [b]1[/b] and Laser at slot [b]5[/b] on each page.
+
+[list]
+[*] [b]Page 1[/b] — Blocks, half blocks, panels and half panels. Slot 9 holds light armor.
+[*] [b]Page 2[/b] — Center panels, half center panels, slopes and stairs.
+[*] [b]Page 3[/b] — Side panels, sloped panels and round panels.
+[/list]
 
 Autosave is off. Save manually if you want to keep your changes.
