@@ -175,16 +175,33 @@ def build(template, output):
     for node in checkpoint.findall(".//IdentityId/.."):
         if node.findtext("IdentityId") == owner:
             fields(node, DisplayName="Viktor")
-    equipment = [f"ArcadeCarpets{p}{k}1x1Large" for p in PRINTS for k in KINDS] + [
-        "LargeBlockArmorBlock"
+    groups = ET.parse(ROOT / "Mod/Data/ArcadeCarpets.sbc").findall(
+        "BlockVariantGroups/BlockVariantGroup"
+    )
+    primary = {
+        g.find("Id").get("Subtype"): g.find("Blocks/Block").get("Subtype")
+        for g in groups
+    }
+    pages = [
+        KINDS,
+        ("CenterPanel", "HalfCenterPanel", "Slope", "Stairs"),
+        tuple(PROFILES),
     ]
+    equipment = {}
+    for page, kinds in enumerate(pages):
+        for row, pattern in enumerate(PRINTS):
+            for col, kind in enumerate(kinds):
+                equipment[9 * page + 4 * row + col] = primary[
+                    f"ArcadeCarpets{pattern}{kind}Group"
+                ]
+    equipment[8] = "LargeBlockArmorBlock"
     for slots in checkpoint.findall(".//Slots"):
-        for slot in slots.findall("Slot"):
-            index = int(slot.findtext("Index"))
-            if index < len(equipment):
-                slot.find("Data/DefinitionId").attrib.update(
-                    Type="MyObjectBuilder_CubeBlock", Subtype=equipment[index]
-                )
+        slots.clear()
+        for index, name in sorted(equipment.items()):
+            slot = add(slots, "Slot")
+            fields(slot, Index=index, Item="")
+            data = add(slot, "Data", {TYPE: "MyObjectBuilder_ToolbarItemCubeBlock"})
+            add(data, "DefinitionId", Type="MyObjectBuilder_CubeBlock", Subtype=name)
     settings = checkpoint.find("Settings")
     fields(
         settings,

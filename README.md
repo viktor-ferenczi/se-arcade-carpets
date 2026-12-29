@@ -10,6 +10,8 @@ The Blender preview uses the shipped meshes and color maps. Each top platform jo
 
 Copy the contents of `Mod` into an `Arcade Carpets` folder under your Space Engineers `Mods` directory. Enable it on the world, then search the G menu for **Arcade Carpets**. No scripts or other mods are required.
 
+Select **Arcade Carpets** in the G menu to see all 22 Bowling and Laser groups. Drag a group to one toolbar slot and scroll to switch variants. The 11 indented categories below Arcade Carpets list each size or profile separately.
+
 All dimensions are in grid cells. Both prints support large and small grids. Half blocks keep the full footprint and halve the height.
 
 | Block or full panel | Half-panel coverage | Cells reserved for a half panel |
@@ -53,6 +55,14 @@ Full blocks seal all six sides. Half blocks seal their base. Slopes and stairs s
 
 The [demo save](Arcade%20Carpets%20Demo) starts in offline Creative mode. It uses the local mod named `Arcade Carpets`. The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
 
+The demo puts all 22 groups on three character toolbar pages. Bowling starts at slot 1 and Laser at slot 5. Slot 9 on page 1 holds light armor.
+
+| Page | Bowling slots | Laser slots | Groups in order |
+| --- | --- | --- | --- |
+| 1 | 1–4 | 5–8 | Blocks, half blocks, panels, half panels |
+| 2 | 1–4 | 5–8 | Center panels, half center panels, slopes, stairs |
+| 3 | 1–3 | 5–7 | Side panels, sloped panels, round panels |
+
 ![Blender preview of the large and small platforms](Arcade%20Carpets%20Demo/thumb.jpg)
 
 To rebuild from the installed Empty World, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
@@ -74,6 +84,6 @@ bash tools/check_engine.sh
 
 The generator exports boxes from Forma, builds the shaped panels and stairs in grid coordinates, then writes MWM files. It fits the Blender toolchain’s convex test cube to the rectangular pieces. The other hulls in `tools/Hulls` come from the geometry in `tools/shapes.py`. Only changes to those shapes need a separate run of `tools/hulls.py`, which takes a file-capable Linux Havok binding and the path to the game’s `Havok.dll`. The game supplies the armor textures.
 
-The Python checks read the compiled models, block definitions, save and DDS files. They check materials, box collisions, panel seams, UVs and the edges of every mip level in four orientations. The engine check requires Mono and the game’s `Bin64` directory (override with `SE_BIN64`). It imports every model and checks each cell face with SE’s pressurization code.
+The Python checks read the compiled models, block definitions, save and DDS files. They check materials, box collisions, panel seams, UVs and the edges of every mip level in four orientations. The engine check requires Mono and the game’s `Bin64` directory (override with `SE_BIN64`). It imports every model, resolves variant groups on both grids, checks category membership and tests each cell face with SE’s pressurization code.
 
 Run `blender --background --factory-startup --python tools/preview.py` with Blender 5.3 for the floor preview. Append `-- --details` for the stair and panel preview.
