@@ -1,0 +1,18 @@
+[h1]Arcade Carpets Demo[/h1]
+
+Fly over two platforms in an Empty World and see every Arcade Carpets piece before you build. The small grid is closest to you. The large grid is just beyond it.
+
+[b]Required mod — Arcade Carpets[/b] — TBD
+
+[h2]Take a look around[/h2]
+[list]
+[*] Follow the [b]orange[/b] border for Bowling and the [b]cyan[/b] border for Laser.
+[*] From left to right, each row shows full blocks, half-height blocks, panels and half-width panels.
+[*] Look for the stars inside the rings. Some sit where four tiles meet, including pieces turned 90 degrees.
+[*] Fly under the panels sticking out from the sides of each platform to see the print on the back.
+[/list]
+
+[h2]Try your own layout[/h2]
+The world starts in offline Creative mode with your jetpack on. Toolbar slots [b]1–4[/b] hold Bowling pieces and [b]5–8[/b] hold Laser pieces. Scroll to change size. Slot [b]9[/b] holds light armor.
+
+Autosave is off. Save manually if you want to keep your changes.
