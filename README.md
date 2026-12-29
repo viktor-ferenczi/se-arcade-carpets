@@ -53,7 +53,7 @@ Full blocks seal all six sides. Half blocks seal their base. Slopes and stairs s
 
 ## Arcade Carpets Demo
 
-The [demo save](Arcade%20Carpets%20Demo) starts in offline Creative mode. It loads the Steam Workshop version of Arcade Carpets (item `3865663058`). The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
+Subscribe to [Arcade Carpets Demo on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865664690) or use the [demo save](Arcade%20Carpets%20Demo) in this repository. The world starts in offline Creative mode and loads the [Arcade Carpets mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058). The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
 
 The demo puts all 22 groups on three character toolbar pages. Bowling starts at slot 1 and Laser at slot 5. Slot 9 on page 1 holds light armor.
 
@@ -67,7 +67,7 @@ The demo puts all 22 groups on three character toolbar pages. Bowling starts at 
 
 To rebuild from the installed Empty World, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
 
-Use [SteamDemoDescription.txt](SteamDemoDescription.txt) when publishing the world. Once it’s online, add its Workshop link to [SteamDescription.txt](SteamDescription.txt).
+The Workshop descriptions for the [mod](SteamDescription.txt) and [demo world](SteamDemoDescription.txt) link to each other.
 
 ## Regenerate the mod on Linux
 
