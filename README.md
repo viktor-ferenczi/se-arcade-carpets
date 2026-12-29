@@ -10,7 +10,19 @@ The Blender preview uses the shipped meshes and color maps. Each top platform jo
 
 Copy the contents of `Mod` into an `Arcade Carpets` folder under your Space Engineers `Mods` directory. Enable it on the world, then search the G menu for **Arcade Carpets**. No scripts or other mods are required.
 
-Both grid sizes have the same nine sizes in each group. Scroll through 1×1, 1×2, 1×3, 2×3, 3×3, 1×5, 2×5, 3×5 and 5×5.
+All dimensions are in grid cells. Both prints support large and small grids. Half blocks keep the full footprint and halve the height.
+
+| Block or full panel | Half-panel coverage | Cells reserved for a half panel |
+| --- | --- | --- |
+| 1×1 | ½×1 | 1×1 |
+| 1×2 | ½×2 | 1×2 |
+| 1×3 | ½×3 | 1×3 |
+| 2×3 | 1×3 | 1×3 |
+| 3×3 | 1½×3 | 2×3 |
+| 1×5 | ½×5 | 1×5 |
+| 2×5 | 1×5 | 1×5 |
+| 3×5 | 1½×5 | 2×5 |
+| 5×5 | 2½×5 | 3×5 |
 
 | Piece | Coverage | Carpet |
 | --- | --- | --- |
