@@ -4,7 +4,7 @@
   <ElapsedGameTime>1342560000</ElapsedGameTime>
   <SessionName>Arcade Carpets Demo</SessionName>
   <SpectatorPosition>
-    <Position x="0" y="95" z="98" />
+    <Position x="0" y="46" z="50" />
     <Forward x="0" y="-0.7313537" z="-0.6819984" />
     <Up x="0" y="0.6819984" z="-0.7313537" />
     <Orientation>
@@ -20,7 +20,7 @@
   <CameraEntity>124168712738897777</CameraEntity>
   <ControlledObject>124168712738897777</ControlledObject>
   <Password />
-  <Description>Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. Look along the outer rows for stairs, slopes, centered and curved panels. Fly under the side panels to see their backs.</Description>
+  <Description>Two static platforms, small grid in front. Bowling is on the left in orange, Laser on the right in cyan. Fly under the side panels, then try the slopes and stairs at the back.</Description>
   <LastSaveTime>2016-12-19T15:10:26.7717148+01:00</LastSaveTime>
   <SpectatorDistance>2.6</SpectatorDistance>
   <WorkshopId>3865664690</WorkshopId>

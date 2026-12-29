@@ -174,7 +174,7 @@ def main():
     blocks = {
         b.findtext("Id/SubtypeId"): b for b in root.findall("CubeBlocks/Definition")
     }
-    assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 168
+    assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 144
     assert {p.stem for p in (MOD / "Models/ArcadeCarpets").glob("*.mwm")} == set(blocks)
     assert {
         p.stem for p in (MOD / "Textures/ArcadeCarpets").glob("ArcadeCarpets*.dds")
@@ -248,7 +248,7 @@ def main():
             "CenterPanel",
             "HalfCenterPanel",
         ):
-            for w, d in ((1, 1), (3, 3), (3, 5)):
+            for w, d in ((1, 1), (3, 3)):
                 for grid in ("Large", "Small"):
                     base = f"ArcadeCarpets{pattern}{kind}{w}x{d}"
                     remaining.remove(base + grid)

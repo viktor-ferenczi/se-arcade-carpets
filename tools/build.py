@@ -8,7 +8,7 @@ from mounts import mounts
 import re
 from prints import ROOT, textures, icon
 
-FLAT_SIZES = [(1, 1), (3, 3), (3, 5)]
+FLAT_SIZES = [(1, 1), (3, 3)]
 RAMP_SIZES = [(1, 1), (1, 2), (1, 3)]
 KINDS = {
     "Block": 1,

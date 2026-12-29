@@ -244,126 +244,6 @@
     <Definition>
       <Id>
         <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserBlock3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserBlock3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserBlock3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="375" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="1" />
-      </MountPoints>
-      <IsAirTight>true</IsAirTight>
-      <BlockPairName>ArcadeCarpetsLaserBlock3x5</BlockPairName>
-      <BuildTimeSeconds>125</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingBlock3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingBlock3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingBlock3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="375" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="1" />
-      </MountPoints>
-      <IsAirTight>true</IsAirTight>
-      <BlockPairName>ArcadeCarpetsBowlingBlock3x5</BlockPairName>
-      <BuildTimeSeconds>125</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserBlock3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserBlock3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserBlock3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="1" />
-      </MountPoints>
-      <IsAirTight>true</IsAirTight>
-      <BlockPairName>ArcadeCarpetsLaserBlock3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingBlock3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingBlock3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingBlock3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="1" />
-      </MountPoints>
-      <IsAirTight>true</IsAirTight>
-      <BlockPairName>ArcadeCarpetsBowlingBlock3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
         <SubtypeId>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeId>
       </Id>
       <DisplayName>Arcade Carpets - Laser Half Block 1x1</DisplayName>
@@ -583,118 +463,6 @@
       </MountPoints>
       <BlockPairName>ArcadeCarpetsBowlingHalfBlock3x3</BlockPairName>
       <BuildTimeSeconds>3</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserHalfBlock3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Half Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserHalfBlock3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserHalfBlock3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="188" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserHalfBlock3x5</BlockPairName>
-      <BuildTimeSeconds>63</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingHalfBlock3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Half Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingHalfBlock3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingHalfBlock3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="188" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingHalfBlock3x5</BlockPairName>
-      <BuildTimeSeconds>63</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserHalfBlock3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Half Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserHalfBlock3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserHalfBlock3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserHalfBlock3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingHalfBlock3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Half Block 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingHalfBlock3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingHalfBlock3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingHalfBlock3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
       <PCU>1</PCU>
     </Definition>
     <Definition>
@@ -924,118 +692,6 @@
     <Definition>
       <Id>
         <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="75" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserPanel3x5</BlockPairName>
-      <BuildTimeSeconds>25</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="75" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingPanel3x5</BlockPairName>
-      <BuildTimeSeconds>25</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserPanel3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Right" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0" StartY="0" EndX="3" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingPanel3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
         <SubtypeId>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeId>
       </Id>
       <DisplayName>Arcade Carpets - Laser Half Panel 1x1</DisplayName>
@@ -1247,114 +903,6 @@
       </MountPoints>
       <BlockPairName>ArcadeCarpetsBowlingHalfPanel3x3</BlockPairName>
       <BuildTimeSeconds>2</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserHalfPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Half Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserHalfPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserHalfPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="38" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="1.5" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0" EndX="2" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserHalfPanel3x5</BlockPairName>
-      <BuildTimeSeconds>13</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingHalfPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Half Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingHalfPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingHalfPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="38" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="1.5" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0" EndX="2" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingHalfPanel3x5</BlockPairName>
-      <BuildTimeSeconds>13</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserHalfPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Half Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserHalfPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserHalfPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="8" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="1.5" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0" EndX="2" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserHalfPanel3x5</BlockPairName>
-      <BuildTimeSeconds>3</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingHalfPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Half Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingHalfPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingHalfPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="8" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" />
-        <MountPoint Side="Left" StartX="0" StartY="0" EndX="5" EndY="0.1" />
-        <MountPoint Side="Back" StartX="0" StartY="0" EndX="1.5" EndY="0.1" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0" EndX="2" EndY="0.1" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingHalfPanel3x5</BlockPairName>
-      <BuildTimeSeconds>3</BuildTimeSeconds>
       <PCU>1</PCU>
     </Definition>
     <Definition>
@@ -1592,122 +1140,6 @@
     <Definition>
       <Id>
         <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserCenterPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserCenterPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserCenterPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="75" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>25</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingCenterPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingCenterPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingCenterPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="75" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>25</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserCenterPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserCenterPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserCenterPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingCenterPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingCenterPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="3" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingCenterPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="15" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="3" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Right" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0" StartY="0.4" EndX="3" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>5</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
         <SubtypeId>ArcadeCarpetsLaserHalfCenterPanel1x1Large</SubtypeId>
       </Id>
       <DisplayName>Arcade Carpets - Laser Half Center Panel 1x1</DisplayName>
@@ -1919,118 +1351,6 @@
       </MountPoints>
       <BlockPairName>ArcadeCarpetsBowlingHalfCenterPanel3x3</BlockPairName>
       <BuildTimeSeconds>2</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserHalfCenterPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Half Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserHalfCenterPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserHalfCenterPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="38" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="1.5" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0.4" EndX="2" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserHalfCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>13</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingHalfCenterPanel3x5Large</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Half Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingHalfCenterPanel3x5.dds</Icon>
-      <CubeSize>Large</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingHalfCenterPanel3x5Large.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="38" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="1.5" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0.4" EndX="2" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingHalfCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>13</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsLaserHalfCenterPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Laser Half Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsLaserHalfCenterPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsLaserHalfCenterPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="8" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="1.5" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0.4" EndX="2" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsLaserHalfCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>3</BuildTimeSeconds>
-      <PCU>1</PCU>
-    </Definition>
-    <Definition>
-      <Id>
-        <TypeId>CubeBlock</TypeId>
-        <SubtypeId>ArcadeCarpetsBowlingHalfCenterPanel3x5Small</SubtypeId>
-      </Id>
-      <DisplayName>Arcade Carpets - Bowling Half Center Panel 3x5</DisplayName>
-      <Icon>Textures\ArcadeCarpets\ArcadeCarpetsBowlingHalfCenterPanel3x5.dds</Icon>
-      <CubeSize>Small</CubeSize>
-      <BlockTopology>TriangleMesh</BlockTopology>
-      <Size x="2" y="1" z="5" />
-      <ModelOffset x="0" y="0" z="0" />
-      <Model>Models\ArcadeCarpets\ArcadeCarpetsBowlingHalfCenterPanel3x5Small.mwm</Model>
-      <UsesDeformation>false</UsesDeformation>
-      <Components>
-        <Component Subtype="SteelPlate" Count="8" />
-      </Components>
-      <CriticalComponent Subtype="SteelPlate" Index="0" />
-      <MountPoints>
-        <MountPoint Side="Top" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Bottom" StartX="0" StartY="0" EndX="1.5" EndY="5" Enabled="false" />
-        <MountPoint Side="Left" StartX="0" StartY="0.4" EndX="5" EndY="0.5" />
-        <MountPoint Side="Back" StartX="0" StartY="0.4" EndX="1.5" EndY="0.5" />
-        <MountPoint Side="Front" StartX="0.5" StartY="0.4" EndX="2" EndY="0.5" />
-      </MountPoints>
-      <BlockPairName>ArcadeCarpetsBowlingHalfCenterPanel3x5</BlockPairName>
-      <BuildTimeSeconds>3</BuildTimeSeconds>
       <PCU>1</PCU>
     </Definition>
     <Definition>
@@ -4956,8 +4276,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserBlock1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserBlock3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserBlock3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserBlock3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserBlock3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -4969,8 +4287,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingBlock1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingBlock3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingBlock3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingBlock3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingBlock3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -4982,8 +4298,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfBlock1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfBlock3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfBlock3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfBlock3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfBlock3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -4995,8 +4309,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfBlock1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfBlock3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfBlock3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfBlock3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfBlock3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5008,8 +4320,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5021,8 +4331,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5034,8 +4342,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5047,8 +4353,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5060,8 +4364,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserCenterPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserCenterPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserCenterPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserCenterPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserCenterPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5073,8 +4375,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingCenterPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingCenterPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingCenterPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingCenterPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingCenterPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5086,8 +4386,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfCenterPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfCenterPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfCenterPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfCenterPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsLaserHalfCenterPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5099,8 +4397,6 @@
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfCenterPanel1x1Small" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfCenterPanel3x3Large" />
         <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfCenterPanel3x3Small" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfCenterPanel3x5Large" />
-        <Block Type="MyObjectBuilder_CubeBlock" Subtype="ArcadeCarpetsBowlingHalfCenterPanel3x5Small" />
       </Blocks>
     </BlockVariantGroup>
     <BlockVariantGroup>
@@ -5342,10 +4638,6 @@
         <string>CubeBlock/ArcadeCarpetsBowlingBlock3x3Large</string>
         <string>CubeBlock/ArcadeCarpetsLaserBlock3x3Small</string>
         <string>CubeBlock/ArcadeCarpetsBowlingBlock3x3Small</string>
-        <string>CubeBlock/ArcadeCarpetsLaserBlock3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingBlock3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsLaserBlock3x5Small</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingBlock3x5Small</string>
       </ItemIds>
     </Category>
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
@@ -5364,10 +4656,6 @@
         <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock3x3Large</string>
         <string>CubeBlock/ArcadeCarpetsLaserHalfBlock3x3Small</string>
         <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock3x3Small</string>
-        <string>CubeBlock/ArcadeCarpetsLaserHalfBlock3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsLaserHalfBlock3x5Small</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock3x5Small</string>
       </ItemIds>
     </Category>
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
@@ -5386,10 +4674,6 @@
         <string>CubeBlock/ArcadeCarpetsBowlingPanel3x3Large</string>
         <string>CubeBlock/ArcadeCarpetsLaserPanel3x3Small</string>
         <string>CubeBlock/ArcadeCarpetsBowlingPanel3x3Small</string>
-        <string>CubeBlock/ArcadeCarpetsLaserPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsLaserPanel3x5Small</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingPanel3x5Small</string>
       </ItemIds>
     </Category>
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
@@ -5408,10 +4692,6 @@
         <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel3x3Large</string>
         <string>CubeBlock/ArcadeCarpetsLaserHalfPanel3x3Small</string>
         <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel3x3Small</string>
-        <string>CubeBlock/ArcadeCarpetsLaserHalfPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsLaserHalfPanel3x5Small</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel3x5Small</string>
       </ItemIds>
     </Category>
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
@@ -5430,10 +4710,6 @@
         <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel3x3Large</string>
         <string>CubeBlock/ArcadeCarpetsLaserCenterPanel3x3Small</string>
         <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel3x3Small</string>
-        <string>CubeBlock/ArcadeCarpetsLaserCenterPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsLaserCenterPanel3x5Small</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel3x5Small</string>
       </ItemIds>
     </Category>
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
@@ -5452,10 +4728,6 @@
         <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel3x3Large</string>
         <string>CubeBlock/ArcadeCarpetsLaserHalfCenterPanel3x3Small</string>
         <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel3x3Small</string>
-        <string>CubeBlock/ArcadeCarpetsLaserHalfCenterPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel3x5Large</string>
-        <string>CubeBlock/ArcadeCarpetsLaserHalfCenterPanel3x5Small</string>
-        <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel3x5Small</string>
       </ItemIds>
     </Category>
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
