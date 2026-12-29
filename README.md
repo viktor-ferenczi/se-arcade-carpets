@@ -35,6 +35,16 @@ The sides and underside of each solid block use the game's paintable light armor
 
 A 3×5 half panel covers 1½×5 cells. SE reserves the full 2×5 bounding box, so another panel cannot occupy the unused half cell. A 2×3 or 2×5 half panel has the same footprint as a 1×3 or 1×5 panel.
 
+## Arcade Carpets Demo
+
+The [demo save](Arcade%20Carpets%20Demo) starts in offline Creative mode. It uses the local mod named `Arcade Carpets`. The two platforms show all nine sizes of each piece on both grids. The panels at the edges let you inspect both faces from space.
+
+![Blender preview of the large and small platforms](Arcade%20Carpets%20Demo/thumb.jpg)
+
+To rebuild from the installed Empty World, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
+
+Before publishing the world, switch its local mod dependency to the published Arcade Carpets Workshop item. Fill in the links in [SteamDescription.txt](SteamDescription.txt) and [SteamDemoDescription.txt](SteamDemoDescription.txt) when both items are online.
+
 ## Regenerate the mod on Linux
 
 The game loads the files in `Mod` directly. Rebuilding requires Python 3, NumPy, Pillow, DejaVu Sans Bold and the same [Forma CLI revision](https://github.com/Maathony/forma-rust-blender-/tree/afa9ca56b33616542f741b6ebda256ad27cc92d1) used for Arcade Games.
