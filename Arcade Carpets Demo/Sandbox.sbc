@@ -1,14 +1,20 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <MyObjectBuilder_Checkpoint xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <CurrentSector x="0" y="0" z="0" />
   <ElapsedGameTime>1342560000</ElapsedGameTime>
   <SessionName>Arcade Carpets Demo</SessionName>
-  <WorldId>f1d08984-6595-4afe-872a-b6ab2b22ba23</WorldId>
   <SpectatorPosition>
     <Position x="0" y="95" z="98" />
     <Forward x="0" y="-0.7313537" z="-0.6819984" />
     <Up x="0" y="0.6819984" z="-0.7313537" />
+    <Orientation>
+      <X>-0.39874905</X>
+      <Y>-0</Y>
+      <Z>0</Z>
+      <W>0.9170601</W>
+    </Orientation>
   </SpectatorPosition>
+  <SpectatorSpeed x="0.1" y="1" />
   <SpectatorIsLightOn>false</SpectatorIsLightOn>
   <CameraController>Entity</CameraController>
   <CameraEntity>124168712738897777</CameraEntity>
@@ -17,6 +23,9 @@
   <Description>Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. Look along the outer rows for stairs, slopes, centered and curved panels. Fly under the side panels to see their backs.</Description>
   <LastSaveTime>2016-12-19T15:10:26.7717148+01:00</LastSaveTime>
   <SpectatorDistance>2.6</SpectatorDistance>
+  <WorkshopId>3865664690</WorkshopId>
+  <WorkshopServiceName>Steam</WorkshopServiceName>
+  <WorkshopId1 xsi:nil="true" />
   <CharacterToolbar>
     <ToolbarType>Character</ToolbarType>
     <SelectedSlot xsi:nil="true" />
@@ -183,14 +192,16 @@
         </Data>
       </Slot>
     </Slots>
+    <SlotsGamepad />
   </CharacterToolbar>
   <ControlledEntities>
     <dictionary>
       <item>
-        <Key xsi:type="xsd:long">124168712738897777</Key>
-        <Value xsi:type="PlayerId">
+        <Key>124168712738897777</Key>
+        <Value>
           <ClientId>76561198223054696</ClientId>
           <SerialId>0</SerialId>
+          <HashedId>0</HashedId>
         </Value>
       </item>
     </dictionary>
@@ -198,16 +209,20 @@
   <Settings xsi:type="MyObjectBuilder_SessionSettings">
     <GameMode>Creative</GameMode>
     <InventorySizeMultiplier>3</InventorySizeMultiplier>
+    <BlocksInventorySizeMultiplier>1</BlocksInventorySizeMultiplier>
     <AssemblerSpeedMultiplier>3</AssemblerSpeedMultiplier>
     <AssemblerEfficiencyMultiplier>3</AssemblerEfficiencyMultiplier>
     <RefinerySpeedMultiplier>3</RefinerySpeedMultiplier>
     <OnlineMode>OFFLINE</OnlineMode>
     <MaxPlayers>4</MaxPlayers>
     <MaxFloatingObjects>56</MaxFloatingObjects>
+    <TotalBotLimit>32</TotalBotLimit>
     <MaxBackupSaves>5</MaxBackupSaves>
     <MaxGridSize>0</MaxGridSize>
     <MaxBlocksPerPlayer>0</MaxBlocksPerPlayer>
     <TotalPCU>100000</TotalPCU>
+    <PiratePCU>25000</PiratePCU>
+    <GlobalEncounterPCU>25000</GlobalEncounterPCU>
     <MaxFactionsCount>0</MaxFactionsCount>
     <BlockLimitsEnabled>GLOBALLY</BlockLimitsEnabled>
     <EnableRemoteBlockRemoval>true</EnableRemoteBlockRemoval>
@@ -217,6 +232,7 @@
     <WeaponsEnabled>true</WeaponsEnabled>
     <ShowPlayerNamesOnHud>true</ShowPlayerNamesOnHud>
     <ThrusterDamage>true</ThrusterDamage>
+    <CargoShipsEnabled>true</CargoShipsEnabled>
     <EnableSpectator>true</EnableSpectator>
     <WorldSizeKm>0</WorldSizeKm>
     <RespawnShipDelete>false</RespawnShipDelete>
@@ -227,53 +243,166 @@
     <HackSpeedMultiplier>0.33</HackSpeedMultiplier>
     <PermanentDeath>false</PermanentDeath>
     <AutoSaveInMinutes>0</AutoSaveInMinutes>
+    <EnableSaving>true</EnableSaving>
+    <InfiniteAmmo>false</InfiniteAmmo>
+    <EnableContainerDrops>true</EnableContainerDrops>
     <SpawnShipTimeMultiplier>0</SpawnShipTimeMultiplier>
-    <ProceduralDensity>0</ProceduralDensity>
-    <ProceduralSeed>0</ProceduralSeed>
     <DestructibleBlocks>true</DestructibleBlocks>
     <EnableIngameScripts>true</EnableIngameScripts>
     <ViewDistance>15000</ViewDistance>
-    <FloraDensity>20</FloraDensity>
-    <EnableToolShake>false</EnableToolShake>
+    <VoxelGeneratorVersion>4</VoxelGeneratorVersion>
     <EnableOxygen>true</EnableOxygen>
     <EnableOxygenPressurization>true</EnableOxygenPressurization>
-    <EnableResearch>false</EnableResearch>
     <Enable3rdPersonView>true</Enable3rdPersonView>
-    <EnableFlora>true</EnableFlora>
+    <EnableEncounters>false</EnableEncounters>
     <EnableConvertToStation>true</EnableConvertToStation>
     <StationVoxelSupport>false</StationVoxelSupport>
     <EnableSunRotation>false</EnableSunRotation>
     <EnableRespawnShips>true</EnableRespawnShips>
     <ScenarioEditMode>false</ScenarioEditMode>
     <Scenario>false</Scenario>
+    <UpdateRespawnDictionary>false</UpdateRespawnDictionary>
     <CanJoinRunning>false</CanJoinRunning>
     <PhysicsIterations>8</PhysicsIterations>
-    <SunRotationIntervalMinutes>119.999992</SunRotationIntervalMinutes>
+    <SunRotationIntervalMinutes>119.99999</SunRotationIntervalMinutes>
     <EnableJetpack>true</EnableJetpack>
     <SpawnWithTools>true</SpawnWithTools>
+    <BlueprintShareTimeout>30</BlueprintShareTimeout>
+    <BlueprintShare>true</BlueprintShare>
     <StartInRespawnScreen>false</StartInRespawnScreen>
     <EnableVoxelDestruction>true</EnableVoxelDestruction>
     <MaxDrones>5</MaxDrones>
+    <EnableDrones>true</EnableDrones>
     <EnableWolfs>false</EnableWolfs>
     <EnableSpiders>false</EnableSpiders>
     <FloraDensityMultiplier>1</FloraDensityMultiplier>
-    <EnableStructuralSimulation>false</EnableStructuralSimulation>
-    <MaxActiveFracturePieces>50</MaxActiveFracturePieces>
-    <EnableScripterRole>false</EnableScripterRole>
-    <ExperimentalMode>true</ExperimentalMode>
-    <EnableVoxelHand>true</EnableVoxelHand>
     <BlockTypeLimits>
       <dictionary />
     </BlockTypeLimits>
+    <EnableScripterRole>false</EnableScripterRole>
+    <MinDropContainerRespawnTime>5</MinDropContainerRespawnTime>
+    <MaxDropContainerRespawnTime>20</MaxDropContainerRespawnTime>
+    <EnableTurretsFriendlyFire>false</EnableTurretsFriendlyFire>
+    <EnableSubgridDamage>false</EnableSubgridDamage>
+    <SyncDistance>3000</SyncDistance>
+    <ExperimentalMode>true</ExperimentalMode>
+    <AdaptiveSimulationQuality>true</AdaptiveSimulationQuality>
+    <EnableVoxelHand>true</EnableVoxelHand>
+    <RemoveOldIdentitiesH>0</RemoveOldIdentitiesH>
+    <TrashRemovalEnabled>true</TrashRemovalEnabled>
+    <StopGridsPeriodMin>15</StopGridsPeriodMin>
+    <TrashFlagsValue>7706</TrashFlagsValue>
+    <AFKTimeountMin>0</AFKTimeountMin>
+    <BlockCountThreshold>20</BlockCountThreshold>
+    <PlayerDistanceThreshold>500</PlayerDistanceThreshold>
+    <OptimalGridCount>0</OptimalGridCount>
+    <PlayerInactivityThreshold>0</PlayerInactivityThreshold>
+    <PlayerCharacterRemovalThreshold>15</PlayerCharacterRemovalThreshold>
+    <VoxelTrashRemovalEnabled>false</VoxelTrashRemovalEnabled>
+    <VoxelPlayerDistanceThreshold>5000</VoxelPlayerDistanceThreshold>
+    <VoxelGridDistanceThreshold>5000</VoxelGridDistanceThreshold>
+    <VoxelAgeThreshold>24</VoxelAgeThreshold>
+    <EnableResearch>false</EnableResearch>
+    <EnableGoodBotHints>true</EnableGoodBotHints>
+    <OptimalSpawnDistance>16000</OptimalSpawnDistance>
+    <EnableAutorespawn>true</EnableAutorespawn>
+    <EnableBountyContracts>true</EnableBountyContracts>
+    <EnableSupergridding>false</EnableSupergridding>
+    <EnableEconomy>false</EnableEconomy>
+    <DepositsCountCoefficient>2</DepositsCountCoefficient>
+    <DepositSizeDenominator>30</DepositSizeDenominator>
+    <WeatherSystem>true</WeatherSystem>
+    <WeatherLightingDamage>false</WeatherLightingDamage>
+    <HarvestRatioMultiplier>1</HarvestRatioMultiplier>
+    <TradeFactionsCount>10</TradeFactionsCount>
+    <StationsDistanceInnerRadius>5000000</StationsDistanceInnerRadius>
+    <StationsDistanceOuterRadiusStart>5000000</StationsDistanceOuterRadiusStart>
+    <StationsDistanceOuterRadiusEnd>10000000</StationsDistanceOuterRadiusEnd>
+    <EconomyTickInSeconds>600</EconomyTickInSeconds>
+    <NPCGridClaimTimeLimit>120</NPCGridClaimTimeLimit>
+    <SimplifiedSimulation>false</SimplifiedSimulation>
+    <SuppressedWarnings />
+    <EnablePcuTrading>true</EnablePcuTrading>
+    <FamilySharing>true</FamilySharing>
+    <EnableSelectivePhysicsUpdates>false</EnableSelectivePhysicsUpdates>
+    <PredefinedAsteroids>true</PredefinedAsteroids>
+    <UseConsolePCU>false</UseConsolePCU>
+    <MaxPlanets>99</MaxPlanets>
+    <OffensiveWordsFiltering>false</OffensiveWordsFiltering>
+    <AdjustableMaxVehicleSpeed>true</AdjustableMaxVehicleSpeed>
+    <EnableMatchComponent>false</EnableMatchComponent>
+    <PreMatchDuration>0</PreMatchDuration>
+    <MatchDuration>0</MatchDuration>
+    <PostMatchDuration>0</PostMatchDuration>
+    <EnableFriendlyFire>true</EnableFriendlyFire>
+    <EnableTeamBalancing>false</EnableTeamBalancing>
+    <CharacterSpeedMultiplier>1</CharacterSpeedMultiplier>
+    <EnableRecoil>true</EnableRecoil>
+    <EnvironmentDamageMultiplier>1</EnvironmentDamageMultiplier>
+    <EnableGamepadAimAssist>false</EnableGamepadAimAssist>
+    <BackpackDespawnTimer>5</BackpackDespawnTimer>
+    <EnableFactionPlayerNames>false</EnableFactionPlayerNames>
+    <EnableTeamScoreCounters>true</EnableTeamScoreCounters>
+    <EnableSpaceSuitRespawn>true</EnableSpaceSuitRespawn>
+    <MatchRestartWhenEmptyTime>0</MatchRestartWhenEmptyTime>
+    <EnableFactionVoiceChat>false</EnableFactionVoiceChat>
+    <EnableOrca>true</EnableOrca>
+    <MaxProductionQueueLength>50</MaxProductionQueueLength>
+    <PrefetchShapeRayLengthLimit>15000</PrefetchShapeRayLengthLimit>
+    <EnemyTargetIndicatorDistance>20</EnemyTargetIndicatorDistance>
+    <EnableTrashSettingsPlatformOverride>true</EnableTrashSettingsPlatformOverride>
+    <MinimumWorldSize>0</MinimumWorldSize>
+    <MaxCargoBags>100</MaxCargoBags>
+    <TrashCleanerCargoBagsMaxLiveTime>30</TrashCleanerCargoBagsMaxLiveTime>
     <ScrapEnabled>false</ScrapEnabled>
+    <BroadcastControllerMaxOfflineTransmitDistance>200</BroadcastControllerMaxOfflineTransmitDistance>
+    <TemporaryContainers>true</TemporaryContainers>
+    <GlobalEncounterTimer>15</GlobalEncounterTimer>
+    <GlobalEncounterCap>1</GlobalEncounterCap>
+    <GlobalEncounterEnableRemovalTimer>true</GlobalEncounterEnableRemovalTimer>
+    <GlobalEncounterMinRemovalTimer>90</GlobalEncounterMinRemovalTimer>
+    <GlobalEncounterMaxRemovalTimer>180</GlobalEncounterMaxRemovalTimer>
+    <GlobalEncounterRemovalTimeClock>30</GlobalEncounterRemovalTimeClock>
+    <EncounterDensity>0.35</EncounterDensity>
+    <EncounterGeneratorVersion>6</EncounterGeneratorVersion>
+    <EnablePlanetaryEncounters>true</EnablePlanetaryEncounters>
+    <PlanetaryEncounterTimerMin>15</PlanetaryEncounterTimerMin>
+    <PlanetaryEncounterTimerMax>30</PlanetaryEncounterTimerMax>
+    <PlanetaryEncounterTimerFirst>5</PlanetaryEncounterTimerFirst>
+    <PlanetaryEncounterExistingStructuresRange>7000</PlanetaryEncounterExistingStructuresRange>
+    <PlanetaryEncounterAreaLockdownRange>10000</PlanetaryEncounterAreaLockdownRange>
+    <PlanetaryEncounterDesiredSpawnRange>6000</PlanetaryEncounterDesiredSpawnRange>
+    <PlanetaryEncounterPresenceRange>20000</PlanetaryEncounterPresenceRange>
+    <PlanetaryEncounterDespawnTimeout>120</PlanetaryEncounterDespawnTimeout>
+    <LimitBlocksBy>BlockPairName</LimitBlocksBy>
+    <MaxHudChatMessageCount>100</MaxHudChatMessageCount>
+    <EnableShareInertiaTensor>false</EnableShareInertiaTensor>
+    <EnableUnsafePistonImpulses>false</EnableUnsafePistonImpulses>
+    <EnableUnsafeRotorTorques>false</EnableUnsafeRotorTorques>
     <EnableRadiation>true</EnableRadiation>
     <SolarRadiationIntensity>0</SolarRadiationIntensity>
+    <ResetForageableItems>true</ResetForageableItems>
+    <ResetForageableItemsTimeM>30</ResetForageableItemsTimeM>
+    <ResetForageableItemsDistance>3000</ResetForageableItemsDistance>
     <FoodConsumptionRate>0</FoodConsumptionRate>
     <EnableSurvivalBuffs>false</EnableSurvivalBuffs>
     <EnableReducedStatsOnRespawn>false</EnableReducedStatsOnRespawn>
-    <EnableEncounters>false</EnableEncounters>
-    <EnableCargoShips>false</EnableCargoShips>
-    <EnableEconomy>false</EnableEconomy>
+    <ReputationDecayRate>0.5</ReputationDecayRate>
+    <RandomizeSeed>false</RandomizeSeed>
+    <GridStorageAllowsInventory>false</GridStorageAllowsInventory>
+    <GridStorageMaxPerPlayer>100</GridStorageMaxPerPlayer>
+    <GridStorageQueueLimit>1</GridStorageQueueLimit>
+    <GridStorageRetrievalTimeMaxMinutes>30</GridStorageRetrievalTimeMaxMinutes>
+    <GridStorageRetrievalTimeMinMinutes>2</GridStorageRetrievalTimeMinMinutes>
+    <GridStorageRetrievalTimeMultiplier>1</GridStorageRetrievalTimeMultiplier>
+    <GridStorageMinutesPerPCU>0.0005</GridStorageMinutesPerPCU>
+    <GridStorageMinutesPerKm>0.004</GridStorageMinutesPerKm>
+    <GridStorageExpediteFactor>0.5</GridStorageExpediteFactor>
+    <GridStorageExpediteCostPerSecond>1000</GridStorageExpediteCostPerSecond>
+    <GridStorageCombatCooldown>60</GridStorageCombatCooldown>
+    <GridStorageMaxDistance>0</GridStorageMaxDistance>
+    <AllowDampeningToHostileGrids>false</AllowDampeningToHostileGrids>
+    <EnableJumpSignatures>true</EnableJumpSignatures>
   </Settings>
   <ScriptManagerData>
     <variables>
@@ -288,9 +417,6 @@
         <Tag>SPRT</Tag>
         <Name>Space Pirates</Name>
         <PrivateInfo />
-        <CustomColor x="0" y="0.00955" z="-0.0385" />
-        <IconColor x="0" y="-0.8" z="0.55" />
-        <FactionIcon>Textures\FactionLogo\PirateIcon.dds</FactionIcon>
         <Members>
           <MyObjectBuilder_FactionMember>
             <PlayerId>144115188075855896</PlayerId>
@@ -303,30 +429,44 @@
         <AutoAcceptPeace>false</AutoAcceptPeace>
         <AcceptHumans>true</AcceptHumans>
         <EnableFriendlyFire>false</EnableFriendlyFire>
+        <FactionType>None</FactionType>
+        <Stations />
+        <CustomColor x="0" y="0.00955" z="-0.0385" />
+        <IconColor x="0" y="-0.8" z="0.55" />
+        <FactionIcon>Textures\FactionLogo\PirateIcon.dds</FactionIcon>
+        <TransferedPCUDelta>0</TransferedPCUDelta>
+        <Score>0</Score>
+        <ObjectivePercentageCompleted>0</ObjectivePercentageCompleted>
+        <FactionIconWorkshopId xsi:nil="true" />
       </MyObjectBuilder_Faction>
     </Factions>
     <Players>
       <dictionary>
         <item>
-          <Key xsi:type="xsd:long">144115188075855896</Key>
-          <Value xsi:type="xsd:long">258961289160008772</Value>
+          <Key>144115188075855896</Key>
+          <Value>258961289160008772</Value>
         </item>
       </dictionary>
     </Players>
     <Relations />
+    <RelationsWithPlayers />
     <Requests />
+    <PlayerToFactionsVis />
   </Factions>
+  <PlayersDeadInCryopods>
+    <dictionary />
+  </PlayersDeadInCryopods>
   <Mods>
     <ModItem FriendlyName="Arcade Carpets">
       <Name>3865663058.sbm</Name>
       <PublishedFileId>3865663058</PublishedFileId>
       <PublishedServiceName>Steam</PublishedServiceName>
-      <IsDependency>false</IsDependency>
     </ModItem>
   </Mods>
   <PromotedUsers>
     <dictionary />
   </PromotedUsers>
+  <CreativeTools />
   <Scenario Type="MyObjectBuilder_ScenarioDefinition" Subtype="EmptyWorld" />
   <RespawnCooldowns />
   <Identities>
@@ -338,6 +478,13 @@
       <ColorMask x="0" y="0" z="0.05" />
       <BlockLimitModifier>0</BlockLimitModifier>
       <LastLoginTime>2016-12-19T15:09:41.8652246+01:00</LastLoginTime>
+      <SavedCharacters />
+      <LastLogoutTime>0001-01-01T00:00:00</LastLogoutTime>
+      <RespawnShips />
+      <LastDeathPosition xsi:nil="true" />
+      <ActiveContracts />
+      <TransferedPCUDelta>0</TransferedPCUDelta>
+      <IsGlobalEncounterSpawner>false</IsGlobalEncounterSpawner>
     </MyObjectBuilder_Identity>
     <MyObjectBuilder_Identity>
       <IdentityId>144115188075855896</IdentityId>
@@ -345,20 +492,29 @@
       <CharacterEntityId>0</CharacterEntityId>
       <BlockLimitModifier>0</BlockLimitModifier>
       <LastLoginTime>2016-12-19T15:09:41.8772258+01:00</LastLoginTime>
+      <SavedCharacters />
+      <LastLogoutTime>0001-01-01T00:00:00</LastLogoutTime>
+      <RespawnShips />
+      <LastDeathPosition xsi:nil="true" />
+      <ActiveContracts />
+      <TransferedPCUDelta>0</TransferedPCUDelta>
+      <IsGlobalEncounterSpawner>false</IsGlobalEncounterSpawner>
     </MyObjectBuilder_Identity>
   </Identities>
   <PreviousEnvironmentHostility>SAFE</PreviousEnvironmentHostility>
   <AllPlayersData>
     <dictionary>
       <item>
-        <Key xsi:type="PlayerId">
+        <Key>
           <ClientId>76561198223054696</ClientId>
           <SerialId>0</SerialId>
+          <HashedId>0</HashedId>
         </Key>
-        <Value xsi:type="MyObjectBuilder_Player">
+        <Value>
           <DisplayName>Viktor</DisplayName>
           <IdentityId>144115188075855895</IdentityId>
           <Connected>true</Connected>
+          <ForceRealPlayer>false</ForceRealPlayer>
           <Toolbar>
             <ToolbarType>Character</ToolbarType>
             <SelectedSlot xsi:nil="true" />
@@ -525,7 +681,9 @@
                 </Data>
               </Slot>
             </Slots>
+            <SlotsGamepad />
           </Toolbar>
+          <EntityCameraData />
           <BuildColorSlots>
             <Vector3>
               <X>0</X>
@@ -538,7 +696,7 @@
               <Z>0.05</Z>
             </Vector3>
             <Vector3>
-              <X>0.333333343</X>
+              <X>0.33333334</X>
               <Y>-0.48</Y>
               <Z>-0.25</Z>
             </Vector3>
@@ -548,7 +706,7 @@
               <Z>0</Z>
             </Vector3>
             <Vector3>
-              <X>0.122222222</X>
+              <X>0.12222222</X>
               <Y>-0.1</Y>
               <Z>0.26</Z>
             </Vector3>
@@ -573,8 +731,8 @@
               <Z>0.25</Z>
             </Vector3>
             <Vector3>
-              <X>0.333333343</X>
-              <Y>-0.329999983</Y>
+              <X>0.33333334</X>
+              <Y>-0.32999998</Y>
               <Z>-0.049999997</Z>
             </Vector3>
             <Vector3>
@@ -583,13 +741,13 @@
               <Z>0.2</Z>
             </Vector3>
             <Vector3>
-              <X>0.122222222</X>
-              <Y>0.0500000045</Y>
-              <Z>0.459999979</Z>
+              <X>0.12222222</X>
+              <Y>0.050000004</Y>
+              <Z>0.45999998</Z>
             </Vector3>
             <Vector3>
               <X>0</X>
-              <Y>-0.799999952</Y>
+              <Y>-0.79999995</Y>
               <Z>0.6</Z>
             </Vector3>
             <Vector3>
@@ -598,6 +756,11 @@
               <Z>-0.13</Z>
             </Vector3>
           </BuildColorSlots>
+          <CreativeToolsEnabled>false</CreativeToolsEnabled>
+          <RemoteAdminSettings>0</RemoteAdminSettings>
+          <PromoteLevel>None</PromoteLevel>
+          <BuildColorSlot>0</BuildColorSlot>
+          <IsWildlifeAgent>false</IsWildlifeAgent>
         </Value>
       </item>
     </dictionary>
@@ -605,11 +768,12 @@
   <AllPlayersColors>
     <dictionary>
       <item>
-        <Key xsi:type="PlayerId">
+        <Key>
           <ClientId>76561198223054696</ClientId>
           <SerialId>0</SerialId>
+          <HashedId>0</HashedId>
         </Key>
-        <Value xsi:type="ArrayOfVector3">
+        <Value>
           <Vector3>
             <X>0</X>
             <Y>-1</Y>
@@ -621,7 +785,7 @@
             <Z>0.05</Z>
           </Vector3>
           <Vector3>
-            <X>0.333333343</X>
+            <X>0.33333334</X>
             <Y>-0.48</Y>
             <Z>-0.25</Z>
           </Vector3>
@@ -631,7 +795,7 @@
             <Z>0</Z>
           </Vector3>
           <Vector3>
-            <X>0.122222222</X>
+            <X>0.12222222</X>
             <Y>-0.1</Y>
             <Z>0.26</Z>
           </Vector3>
@@ -656,8 +820,8 @@
             <Z>0.25</Z>
           </Vector3>
           <Vector3>
-            <X>0.333333343</X>
-            <Y>-0.329999983</Y>
+            <X>0.33333334</X>
+            <Y>-0.32999998</Y>
             <Z>-0.049999997</Z>
           </Vector3>
           <Vector3>
@@ -666,18 +830,18 @@
             <Z>0.2</Z>
           </Vector3>
           <Vector3>
-            <X>0.122222222</X>
-            <Y>0.0500000045</Y>
-            <Z>0.459999979</Z>
+            <X>0.12222222</X>
+            <Y>0.050000004</Y>
+            <Z>0.45999998</Z>
           </Vector3>
           <Vector3>
             <X>0</X>
-            <Y>-0.799999952</Y>
+            <Y>-0.79999995</Y>
             <Z>0.6</Z>
           </Vector3>
           <Vector3>
             <X>0</X>
-            <Y>-0.809999943</Y>
+            <Y>-0.80999994</Y>
             <Z>-0.3</Z>
           </Vector3>
         </Value>
@@ -700,15 +864,18 @@
       <Language>English</Language>
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_SharedStorageComponent">
-      <ExistingFieldsAndStaticAttribute>
-        <dictionary />
-      </ExistingFieldsAndStaticAttribute>
       <BoolStorage>
         <dictionary />
       </BoolStorage>
       <IntStorage>
         <dictionary />
       </IntStorage>
+      <LongStorage>
+        <dictionary />
+      </LongStorage>
+      <ULongStorage>
+        <dictionary />
+      </ULongStorage>
       <StringStorage>
         <dictionary />
       </StringStorage>
@@ -718,6 +885,69 @@
       <Vector3DStorage>
         <dictionary />
       </Vector3DStorage>
+      <BoolListStorage>
+        <dictionary />
+      </BoolListStorage>
+      <IntListStorage>
+        <dictionary />
+      </IntListStorage>
+      <LongListStorage>
+        <dictionary />
+      </LongListStorage>
+      <ULongListStorage>
+        <dictionary />
+      </ULongListStorage>
+      <StringListStorage>
+        <dictionary />
+      </StringListStorage>
+      <FloatListStorage>
+        <dictionary />
+      </FloatListStorage>
+      <Vector3DListStorage>
+        <dictionary />
+      </Vector3DListStorage>
+      <BoolStorageSecondary>
+        <dictionary />
+      </BoolStorageSecondary>
+      <IntStorageSecondary>
+        <dictionary />
+      </IntStorageSecondary>
+      <LongStorageSecondary>
+        <dictionary />
+      </LongStorageSecondary>
+      <ULongStorageSecondary>
+        <dictionary />
+      </ULongStorageSecondary>
+      <StringStorageSecondary>
+        <dictionary />
+      </StringStorageSecondary>
+      <FloatStorageSecondary>
+        <dictionary />
+      </FloatStorageSecondary>
+      <Vector3DStorageSecondary>
+        <dictionary />
+      </Vector3DStorageSecondary>
+      <BoolListStorageSecondary>
+        <dictionary />
+      </BoolListStorageSecondary>
+      <IntListStorageSecondary>
+        <dictionary />
+      </IntListStorageSecondary>
+      <LongListStorageSecondary>
+        <dictionary />
+      </LongListStorageSecondary>
+      <ULongListStorageSecondary>
+        <dictionary />
+      </ULongListStorageSecondary>
+      <StringListStorageSecondary>
+        <dictionary />
+      </StringListStorageSecondary>
+      <FloatListStorageSecondary>
+        <dictionary />
+      </FloatListStorageSecondary>
+      <Vector3DListStorageSecondary>
+        <dictionary />
+      </Vector3DListStorageSecondary>
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_VisualScriptManagerSessionComponent">
       <FirstRun>false</FirstRun>
@@ -729,6 +959,8 @@
       <Questlog>
         <LineData />
         <Title>Prepare to Leave the Escape Pod</Title>
+        <Visible>true</Visible>
+        <IsUsedByVisualScripting>false</IsUsedByVisualScripting>
       </Questlog>
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_SpaceFaunaComponent">
@@ -739,6 +971,7 @@
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_CampaignSessionComponent">
       <IsVanilla>false</IsVanilla>
       <Mod />
+      <CustomRespawnEnabled>false</CustomRespawnEnabled>
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_EnvironmentBotSpawningSystem">
       <TimeSinceLastEventInMs>30963</TimeSinceLastEventInMs>
@@ -749,9 +982,10 @@
       <CoordSystems />
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_SectorWeatherComponent">
-      <BaseSunDirection x="0.339467347" y="0.709795356" z="-0.617213368" />
+      <BaseSunDirection x="0.33946735" y="0.70979536" z="-0.61721337" />
+      <SunDirectionNormalized x="0" y="0" z="0" />
     </MyObjectBuilder_SessionComponent>
-    <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_SpacePlanetTrackComponent" />
+    <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_SessionComponent" />
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_CutsceneSessionComponent">
       <Cutscenes />
       <VoxelPrecachingWaypointNames />
@@ -761,10 +995,11 @@
       <WhitelistMode>false</WhitelistMode>
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_Encounters">
-      <SavedEcounters />
+      <SavedEncounters />
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_WorldGenerator">
       <MarkedAreas />
+      <DeletedAreas />
       <ExistingObjectsSeeds />
     </MyObjectBuilder_SessionComponent>
     <MyObjectBuilder_SessionComponent xsi:type="MyObjectBuilder_PirateAntennas">
@@ -776,35 +1011,12 @@
   <SessionComponentEnabled />
   <SessionComponentDisabled />
   <InGameTime>2081-01-01T07:00:00</InGameTime>
-  <MissionTriggers>
-    <Triggers>
-      <dictionary>
-        <item>
-          <Key xsi:type="pair">
-            <stm>76561197967630685</stm>
-            <ser>0</ser>
-          </Key>
-          <Value xsi:type="MyObjectBuilder_MissionTriggers">
-            <WinTriggers />
-            <LoseTriggers />
-            <Won>false</Won>
-            <Lost>false</Lost>
-          </Value>
-        </item>
-        <item>
-          <Key xsi:type="pair">
-            <stm>0</stm>
-            <ser>0</ser>
-          </Key>
-          <Value xsi:type="MyObjectBuilder_MissionTriggers">
-            <WinTriggers />
-            <LoseTriggers />
-            <Won>false</Won>
-            <Lost>false</Lost>
-          </Value>
-        </item>
-      </dictionary>
-    </Triggers>
-  </MissionTriggers>
   <CustomSkybox />
+  <VicinityModelsCache />
+  <VicinityArmorModelsCache />
+  <VicinityVoxelCache />
+  <WorldId>f1d08984-6595-4afe-872a-b6ab2b22ba23</WorldId>
+  <RemoteAdminSettings>
+    <dictionary />
+  </RemoteAdminSettings>
 </MyObjectBuilder_Checkpoint>
