@@ -63,9 +63,9 @@ The demo puts all 22 groups on three character toolbar pages. Bowling starts at 
 | 2 | 1–4 | 5–8 | Center panels, half center panels, slopes, stairs |
 | 3 | 1–3 | 5–7 | Side panels, sloped panels, round panels |
 
-![Blender preview of the large and small platforms](Arcade%20Carpets%20Demo/thumb.jpg)
+![Carpeted slopes and curved panels on the demo platform](Arcade%20Carpets%20Demo/thumb.jpg)
 
-To rebuild from the installed Empty World, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
+To generate a fresh demo without the published world ID, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
 
 The Workshop descriptions for the [mod](SteamDescription.txt) and [demo world](SteamDemoDescription.txt) link to each other.
 

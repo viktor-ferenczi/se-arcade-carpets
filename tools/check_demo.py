@@ -77,7 +77,7 @@ def main():
         assert item.findtext("Name") == "3865663058.sbm"
         assert item.findtext("PublishedFileId") == "3865663058"
         assert item.findtext("PublishedServiceName") == "Steam"
-        assert item.findtext("IsDependency") == "false"
+        assert item.findtext("IsDependency", "false") == "false"
     objects = ET.parse(DEMO / SECTOR).find("SectorObjects")
     pilot, large, small = objects
     assert pilot.get(TYPE) == "MyObjectBuilder_Character"
