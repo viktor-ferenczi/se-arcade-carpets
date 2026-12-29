@@ -8,7 +8,7 @@ The Blender preview uses the shipped meshes and color maps. Each top platform jo
 
 ## Install and build
 
-Copy the contents of `Mod` into an `Arcade Carpets` folder under your Space Engineers `Mods` directory. Enable it on the world, then search the G menu for **Arcade Carpets**. No scripts or other mods are required.
+Subscribe to [Arcade Carpets on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058). For local development, copy the contents of `Mod` into an `Arcade Carpets` folder under your Space Engineers `Mods` directory. Enable it on the world, then search the G menu for **Arcade Carpets**. No scripts or other mods are required.
 
 Select **Arcade Carpets** in the G menu to see all 22 Bowling and Laser groups. Drag a group to one toolbar slot and scroll to switch variants. The 11 indented categories below Arcade Carpets list each size or profile separately.
 
@@ -53,7 +53,7 @@ Full blocks seal all six sides. Half blocks seal their base. Slopes and stairs s
 
 ## Arcade Carpets Demo
 
-The [demo save](Arcade%20Carpets%20Demo) starts in offline Creative mode. It uses the local mod named `Arcade Carpets`. The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
+The [demo save](Arcade%20Carpets%20Demo) starts in offline Creative mode. It loads the Steam Workshop version of Arcade Carpets (item `3865663058`). The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
 
 The demo puts all 22 groups on three character toolbar pages. Bowling starts at slot 1 and Laser at slot 5. Slot 9 on page 1 holds light armor.
 
@@ -67,7 +67,7 @@ The demo puts all 22 groups on three character toolbar pages. Bowling starts at 
 
 To rebuild from the installed Empty World, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
 
-Before publishing the world, switch its local mod dependency to the published Arcade Carpets Workshop item. Fill in the links in [SteamDescription.txt](SteamDescription.txt) and [SteamDemoDescription.txt](SteamDemoDescription.txt) when both items are online.
+Use [SteamDemoDescription.txt](SteamDemoDescription.txt) when publishing the world. Once it’s online, add its Workshop link to [SteamDescription.txt](SteamDescription.txt).
 
 ## Regenerate the mod on Linux
 

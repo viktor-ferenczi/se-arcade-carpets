@@ -72,10 +72,12 @@ def main():
     for doc in (config, checkpoint):
         assert doc.findtext("Settings/GameMode") == "Creative"
         assert doc.findtext("Settings/OnlineMode") == "OFFLINE"
-        assert [m.findtext("Name") for m in doc.findall("Mods/ModItem")] == [
-            "Arcade Carpets"
-        ]
-        assert doc.findtext("Mods/ModItem/PublishedFileId") == "0"
+        (item,) = doc.findall("Mods/ModItem")
+        assert item.get("FriendlyName") == "Arcade Carpets"
+        assert item.findtext("Name") == "3865663058.sbm"
+        assert item.findtext("PublishedFileId") == "3865663058"
+        assert item.findtext("PublishedServiceName") == "Steam"
+        assert item.findtext("IsDependency") == "false"
     objects = ET.parse(DEMO / SECTOR).find("SectorObjects")
     pilot, large, small = objects
     assert pilot.get(TYPE) == "MyObjectBuilder_Character"

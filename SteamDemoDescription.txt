@@ -2,7 +2,7 @@
 
 Fly over two platforms in an Empty World and see every Arcade Carpets piece before you build. The small grid is closest to you. The large grid is just beyond it.
 
-[b]Required mod — Arcade Carpets[/b] — TBD
+[b]Required mod[/b] — [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058]Arcade Carpets[/url]
 
 [h2]Take a look around[/h2]
 [list]
