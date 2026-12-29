@@ -10,7 +10,7 @@ The Blender preview uses the shipped meshes and color maps. Each top platform jo
 
 Copy the contents of `Mod` into an `Arcade Carpets` folder under your Space Engineers `Mods` directory. Enable it on the world, then search the G menu for **Arcade Carpets**. No scripts or other mods are required.
 
-The G menu has 11 Arcade Carpets categories by shape. Each category contains a Bowling group and a Laser group. Drag a group icon onto your character toolbar. Scroll through its sizes or profiles in that slot.
+Select **Arcade Carpets** in the G menu to see all 22 Bowling and Laser groups. Drag a group to one toolbar slot and scroll to switch variants. The 11 indented categories below Arcade Carpets list each size or profile separately.
 
 All dimensions are in grid cells. Both prints support large and small grids. Half blocks keep the full footprint and halve the height.
 

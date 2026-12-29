@@ -66,6 +66,22 @@ def block(blocks, key, base, title, grid, width, height, depth, kind, profile):
     add(node, "PCU").text = "1"
 
 
+def category(categories, name, title, strict=False):
+    node = add(
+        categories,
+        "Category",
+        {"xsi:type": "MyObjectBuilder_GuiBlockCategoryDefinition"},
+    )
+    ident = add(node, "Id")
+    add(ident, "TypeId").text = "GuiBlockCategoryDefinition"
+    add(ident, "SubtypeId").text = name
+    add(node, "Name").text = name
+    add(node, "DisplayName").text = title
+    if strict:
+        add(node, "StrictSearch").text = "true"
+    return add(node, "ItemIds")
+
+
 def main():
     (MOD / "Data").mkdir(parents=True, exist_ok=True)
     models = MOD / "Models/ArcadeCarpets"
@@ -78,23 +94,16 @@ def main():
     blocks = add(root, "CubeBlocks")
     variants = add(root, "BlockVariantGroups")
     categories = add(root, "CategoryClasses")
+    overview = category(categories, "ArcadeCarpets", "Arcade Carpets", strict=True)
     for kind, height in KINDS.items():
         options = list(piece_options(kind))
         piece = re.sub(r"(?<!^)([A-Z])", r" \1", kind)
-        name = "ArcadeCarpets" + kind
-        category = add(
+        # SE sorts by Name. Vanilla uses three spaces for the rows under Character Items.
+        items = category(
             categories,
-            "Category",
-            {"xsi:type": "MyObjectBuilder_GuiBlockCategoryDefinition"},
+            "ArcadeCarpets" + kind,
+            "   " + piece + ("" if piece.endswith("s") else "s"),
         )
-        ident = add(category, "Id")
-        add(ident, "TypeId").text = "GuiBlockCategoryDefinition"
-        add(ident, "SubtypeId").text = name
-        add(category, "Name").text = name
-        add(category, "DisplayName").text = (
-            "Arcade Carpets - " + piece + ("" if piece.endswith("s") else "s")
-        )
-        items = add(category, "ItemIds")
         groups = {}
         for pattern in prints:
             group = add(variants, "BlockVariantGroup")
@@ -153,6 +162,8 @@ def main():
                         Subtype=key,
                     )
                     add(items, "string").text = "CubeBlock/" + key
+                    if profile == options[0][0]:
+                        add(overview, "string").text = "CubeBlock/" + key
     ET.indent(root)
     ET.ElementTree(root).write(
         MOD / "Data/ArcadeCarpets.sbc", encoding="utf-8", xml_declaration=True

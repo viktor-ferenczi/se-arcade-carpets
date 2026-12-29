@@ -173,9 +173,17 @@ class CheckEngine
                 Icons = g.Icons,
                 DisplayNameString = g.DisplayName,
             };
-            var category = categories.Single(c => c.HasItem(group.Blocks[0].Id.ToString()));
+            var overview = categories.Single(c => c.Name == "ArcadeCarpets");
+            var category = categories.Single(c =>
+                c != overview && c.HasItem(group.Blocks[0].Id.ToString())
+            );
             foreach (var b in group.Blocks)
             {
+                if (
+                    overview.HasItem(b.Id.ToString())
+                    != (b.BlockPairName == group.Blocks[0].BlockPairName)
+                )
+                    throw new Exception(b.Id + " unexpected overview membership");
                 if (!category.HasItem(b.Id.ToString()))
                     throw new Exception(b.Id + " missing from " + category.Name);
                 if (b.BlockVariantsGroup != null)

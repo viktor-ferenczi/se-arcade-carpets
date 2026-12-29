@@ -181,14 +181,24 @@ def main():
         b.get("Subtype") for g in groups for b in g.findall("Blocks/Block")
     ) == sorted(blocks)
     categories = root.findall("CategoryClasses/Category")
-    assert len(categories) == len({c.findtext("Name") for c in categories}) == 11
+    assert len(categories) == len({c.findtext("Name") for c in categories}) == 12
     by_group = {
         g.find("Id").get("Subtype"): [
             b.get("Subtype") for b in g.findall("Blocks/Block")
         ]
         for g in groups
     }
-    for category in categories:
+    overview, *shapes = sorted(categories, key=lambda c: c.findtext("Name"))
+    assert (
+        overview.findtext("Name") == "ArcadeCarpets"
+        and overview.findtext("DisplayName") == "Arcade Carpets"
+    )
+    assert overview.findtext("StrictSearch") == "true"
+    assert sorted(s.text for s in overview.findall("ItemIds/string")) == sorted(
+        "CubeBlock/" + k for variants in by_group.values() for k in variants[:2]
+    )
+    for category in shapes:
+        assert category.findtext("DisplayName").startswith("   ")
         name = category.findtext("Name")
         assert name == category.findtext("Id/SubtypeId")
         kind = name.removeprefix("ArcadeCarpets")

@@ -9,7 +9,7 @@ Remember the carpets in bowling alleys and laser tag arenas? Give your station a
 [/list]
 
 [h2]Build a floor[/h2]
-Open the [b]G menu[/b] and search for [b]Arcade Carpets[/b]. Both prints work on large and small grids. Choose one of 11 shape categories. Drag the Bowling or Laser group to a single toolbar slot and scroll to switch variants. Blocks come in nine sizes.
+Select [b]Arcade Carpets[/b] in the [b]G menu[/b] to see all 22 groups. Drag a Bowling or Laser group to one toolbar slot and scroll to switch variants. To pick an individual piece, select one of the 11 indented categories below Arcade Carpets. Both prints work on large and small grids. Blocks come in nine sizes.
 
 [b]1×1 · 1×2 · 1×3 · 2×3 · 3×3 · 1×5 · 2×5 · 3×5 · 5×5[/b]
 

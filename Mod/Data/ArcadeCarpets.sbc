@@ -9962,10 +9962,65 @@
     <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
       <Id>
         <TypeId>GuiBlockCategoryDefinition</TypeId>
+        <SubtypeId>ArcadeCarpets</SubtypeId>
+      </Id>
+      <Name>ArcadeCarpets</Name>
+      <DisplayName>Arcade Carpets</DisplayName>
+      <StrictSearch>true</StrictSearch>
+      <ItemIds>
+        <string>CubeBlock/ArcadeCarpetsLaserBlock1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingBlock1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserBlock1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingBlock1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserHalfBlock1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserHalfBlock1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserHalfPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserHalfPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserCenterPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserCenterPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserHalfCenterPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserHalfCenterPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserSlope1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingSlope1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserSlope1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingSlope1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserStairs1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingStairs1x1Large</string>
+        <string>CubeBlock/ArcadeCarpetsLaserStairs1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingStairs1x1Small</string>
+        <string>CubeBlock/ArcadeCarpetsLaserSidePanelQuarterLarge</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingSidePanelQuarterLarge</string>
+        <string>CubeBlock/ArcadeCarpetsLaserSidePanelQuarterSmall</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingSidePanelQuarterSmall</string>
+        <string>CubeBlock/ArcadeCarpetsLaserSlopedPanelDiagonalLarge</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingSlopedPanelDiagonalLarge</string>
+        <string>CubeBlock/ArcadeCarpetsLaserSlopedPanelDiagonalSmall</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingSlopedPanelDiagonalSmall</string>
+        <string>CubeBlock/ArcadeCarpetsLaserRoundPanelCurveLarge</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingRoundPanelCurveLarge</string>
+        <string>CubeBlock/ArcadeCarpetsLaserRoundPanelCurveSmall</string>
+        <string>CubeBlock/ArcadeCarpetsBowlingRoundPanelCurveSmall</string>
+      </ItemIds>
+    </Category>
+    <Category xsi:type="MyObjectBuilder_GuiBlockCategoryDefinition">
+      <Id>
+        <TypeId>GuiBlockCategoryDefinition</TypeId>
         <SubtypeId>ArcadeCarpetsBlock</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsBlock</Name>
-      <DisplayName>Arcade Carpets - Blocks</DisplayName>
+      <DisplayName>   Blocks</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserBlock1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingBlock1x1Large</string>
@@ -10011,7 +10066,7 @@
         <SubtypeId>ArcadeCarpetsHalfBlock</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsHalfBlock</Name>
-      <DisplayName>Arcade Carpets - Half Blocks</DisplayName>
+      <DisplayName>   Half Blocks</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserHalfBlock1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingHalfBlock1x1Large</string>
@@ -10057,7 +10112,7 @@
         <SubtypeId>ArcadeCarpetsPanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsPanel</Name>
-      <DisplayName>Arcade Carpets - Panels</DisplayName>
+      <DisplayName>   Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserPanel1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingPanel1x1Large</string>
@@ -10107,7 +10162,7 @@
         <SubtypeId>ArcadeCarpetsHalfPanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsHalfPanel</Name>
-      <DisplayName>Arcade Carpets - Half Panels</DisplayName>
+      <DisplayName>   Half Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserHalfPanel1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingHalfPanel1x1Large</string>
@@ -10157,7 +10212,7 @@
         <SubtypeId>ArcadeCarpetsCenterPanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsCenterPanel</Name>
-      <DisplayName>Arcade Carpets - Center Panels</DisplayName>
+      <DisplayName>   Center Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserCenterPanel1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingCenterPanel1x1Large</string>
@@ -10207,7 +10262,7 @@
         <SubtypeId>ArcadeCarpetsHalfCenterPanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsHalfCenterPanel</Name>
-      <DisplayName>Arcade Carpets - Half Center Panels</DisplayName>
+      <DisplayName>   Half Center Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserHalfCenterPanel1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingHalfCenterPanel1x1Large</string>
@@ -10257,7 +10312,7 @@
         <SubtypeId>ArcadeCarpetsSlope</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsSlope</Name>
-      <DisplayName>Arcade Carpets - Slopes</DisplayName>
+      <DisplayName>   Slopes</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserSlope1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingSlope1x1Large</string>
@@ -10279,7 +10334,7 @@
         <SubtypeId>ArcadeCarpetsStairs</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsStairs</Name>
-      <DisplayName>Arcade Carpets - Stairs</DisplayName>
+      <DisplayName>   Stairs</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserStairs1x1Large</string>
         <string>CubeBlock/ArcadeCarpetsBowlingStairs1x1Large</string>
@@ -10301,7 +10356,7 @@
         <SubtypeId>ArcadeCarpetsSidePanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsSidePanel</Name>
-      <DisplayName>Arcade Carpets - Side Panels</DisplayName>
+      <DisplayName>   Side Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserSidePanelQuarterLarge</string>
         <string>CubeBlock/ArcadeCarpetsBowlingSidePanelQuarterLarge</string>
@@ -10335,7 +10390,7 @@
         <SubtypeId>ArcadeCarpetsSlopedPanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsSlopedPanel</Name>
-      <DisplayName>Arcade Carpets - Sloped Panels</DisplayName>
+      <DisplayName>   Sloped Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserSlopedPanelDiagonalLarge</string>
         <string>CubeBlock/ArcadeCarpetsBowlingSlopedPanelDiagonalLarge</string>
@@ -10377,7 +10432,7 @@
         <SubtypeId>ArcadeCarpetsRoundPanel</SubtypeId>
       </Id>
       <Name>ArcadeCarpetsRoundPanel</Name>
-      <DisplayName>Arcade Carpets - Round Panels</DisplayName>
+      <DisplayName>   Round Panels</DisplayName>
       <ItemIds>
         <string>CubeBlock/ArcadeCarpetsLaserRoundPanelCurveLarge</string>
         <string>CubeBlock/ArcadeCarpetsBowlingRoundPanelCurveLarge</string>
