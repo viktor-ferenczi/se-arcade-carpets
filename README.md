@@ -65,9 +65,10 @@ The Workshop descriptions for the [mod](SteamDescription.txt) and [demo world](S
 
 ## Regenerate the mod on Linux
 
-The game loads the files in `Mod` directly. Rebuilding reads the installed game’s armor and panel definitions. Set `SE_CONTENT` to the game’s `Content` folder for a nonstandard Steam installation. You also need Python 3.10 or later, NumPy, Pillow, DejaVu Sans Bold and the same [Forma CLI revision](https://github.com/Maathony/forma-rust-blender-/tree/afa9ca56b33616542f741b6ebda256ad27cc92d1) used for Arcade Games.
+The game loads the files in `Mod` directly. Rebuilding reads the installed game’s armor and panel definitions. Set `SE_CONTENT` to the game’s `Content` folder for a nonstandard Steam installation. You also need Python 3.10 or later, NumPy, Pillow, ispc_texcomp, DejaVu Sans Bold and the same [Forma CLI revision](https://github.com/Maathony/forma-rust-blender-/tree/afa9ca56b33616542f741b6ebda256ad27cc92d1) used for Arcade Games.
 
 ```sh
+python3 -m pip install numpy Pillow ispc_texcomp==1.0.1
 cargo install --git https://github.com/Maathony/forma-rust-blender- --rev afa9ca56b33616542f741b6ebda256ad27cc92d1 --locked forma-cli
 python3 tools/build.py
 python3 tools/check.py
@@ -78,6 +79,8 @@ bash tools/check_engine.sh
 
 The generator exports boxes from Forma, builds the shaped panels and stairs in grid coordinates, then writes MWM files. It fits the Blender toolchain’s convex test cube to the rectangular pieces. The other hulls in `tools/Hulls` come from the geometry in `tools/shapes.py`. Only changes to those shapes need a separate run of `tools/hulls.py`, which takes a file-capable Linux Havok binding and the path to the game’s `Havok.dll`. The game supplies the armor textures.
 
-The Python checks read the compiled models, block definitions, save and DDS files. They check materials, box collisions, panel seams, UVs and the edges of every mip level in four orientations. The engine check requires Mono and the game’s `Bin64` directory (override with `SE_BIN64`). It imports every model, resolves variant groups on both grids, checks category membership and tests each cell face with SE’s pressurization code.
+The generator stores the prints and icons as BC7 DDS files with full mip chains. The pile normal and gloss map uses linear BC7. The other textures use sRGB. Each group of rotated and mirrored border blocks shares a BC7 palette, so matching edges decode to identical pixels.
+
+The Python checks read the compiled models, block definitions, save and DDS files. They check materials, box collisions, panel seams, UVs and the decoded edges of every carpet mip level in four orientations. The engine check requires Mono and the game’s `Bin64` directory (override with `SE_BIN64`). It imports every model, resolves variant groups on both grids, checks category membership and tests each cell face with SE’s pressurization code.
 
 Run `blender --background --factory-startup --python tools/preview.py` with Blender 5.3 for the floor preview. Append `-- --details` for the stair and panel preview.

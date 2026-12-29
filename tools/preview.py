@@ -30,17 +30,12 @@ def material(name):
         shader.inputs["Base Color"].default_value = (0.105, 0.161, 0.24, 1)
         shader.inputs["Metallic"].default_value = 0.55
     else:
-        pixels = (
-            np.fromfile(
-                MOD / "Textures/ArcadeCarpets" / (name + "_cm.dds"),
-                dtype=np.uint8,
-                count=512 * 512 * 4,
-                offset=128,
-            )
-            .astype("float32")
-            .reshape(-1, 4)
-        )
-        pixels = (pixels / 255) ** 2.2
+        path = MOD / "Textures/ArcadeCarpets" / (name + "_cm.dds")
+        source = bpy.data.images.load(str(path))
+        pixels = np.empty(len(source.pixels), "float32")
+        source.pixels.foreach_get(pixels)
+        # Blender reads DDS bottom-up. The mesh UVs use the stored row order.
+        pixels = pixels.reshape(512, 512, 4)[::-1].reshape(-1, 4) ** 2.2
         pixels[:, 3] = 1
         tex = m.node_tree.nodes.new("ShaderNodeTexImage")
         tex.image = bpy.data.images.new(name, 512, 512, float_buffer=True)

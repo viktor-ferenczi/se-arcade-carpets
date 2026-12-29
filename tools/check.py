@@ -108,25 +108,35 @@ def verify(block, pattern, kind, w, d, grid):
             np.testing.assert_array_equal(uv[i, mask], face[mask][:, [0, 2]])
 
 
-def edges(name):
-    with (MOD / "Textures/ArcadeCarpets" / (name + ".dds")).open("rb") as f:
+def levels(path, expected):
+    from PIL import Image
+
+    with path.open("rb") as f:
         assert f.read(4) == b"DDS "
         header = unpack("<31I", f.read(124))
         size = header[2]
-        assert size == header[3] == 512 and header[6] == 10
+        assert size == header[3] == expected and header[6] == size.bit_length()
+        assert header[20] == int.from_bytes(b"DX10", "little")
+        fmt = 98 if path.stem.endswith("_ng") else 99
+        assert unpack("<5I", f.read(20)) == (fmt, 3, 0, 1, 0)
         while size:
-            data = np.frombuffer(f.read(size * size * 4), "uint8").reshape(
-                size, size, 4
+            data = f.read(max(4, size) ** 2)
+            yield np.asarray(
+                Image.frombytes("RGBA", (size, size), data, "bcn", (7, "BC7"))
             )
-            if size == 512 and name.endswith("_cm"):
-                # The ring centers are shared by four corners or two edge halves.
-                for column in (0, size // 2):
-                    assert data[0, column, :3].max() > 100, (name, column)
-            for k in range(4):
-                np.testing.assert_array_equal(data[0], np.rot90(data, k)[-1])
-                np.testing.assert_array_equal(data[0], np.rot90(data, k)[0, ::-1])
             size //= 2
         assert not f.read()
+
+
+def edges(name):
+    for data in levels(MOD / "Textures/ArcadeCarpets" / (name + ".dds"), 512):
+        if len(data) == 512 and name.endswith("_cm"):
+            # The ring centers are shared by four corners or two edge halves.
+            for column in (0, len(data) // 2):
+                assert data[0, column, :3].max() > 100, (name, column)
+        for k in range(4):
+            np.testing.assert_array_equal(data[0], np.rot90(data, k)[-1])
+            np.testing.assert_array_equal(data[0], np.rot90(data, k)[0, ::-1])
 
 
 def check_surface(block):
@@ -176,9 +186,13 @@ def main():
     }
     assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 144
     assert {p.stem for p in (MOD / "Models/ArcadeCarpets").glob("*.mwm")} == set(blocks)
-    assert {
-        p.stem for p in (MOD / "Textures/ArcadeCarpets").glob("ArcadeCarpets*.dds")
-    } == {b.findtext("BlockPairName") for b in blocks.values()}
+    icons = list((MOD / "Textures/ArcadeCarpets").glob("ArcadeCarpets*.dds"))
+    assert {p.stem for p in icons} == {
+        b.findtext("BlockPairName") for b in blocks.values()
+    }
+    for path in icons:
+        icon, *mips = levels(path, 128)
+        assert len(mips) == 7 and icon[0, 0, 3] < 5 and icon[64, 64, 3] > 250, path
     groups = root.findall("BlockVariantGroups/BlockVariantGroup")
     assert len(groups) == 22
     assert sorted(
