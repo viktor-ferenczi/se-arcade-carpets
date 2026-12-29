@@ -5,6 +5,7 @@ from math import cos, sin, pi
 from struct import pack
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+from bc7 import compress
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "Mod/Textures/ArcadeCarpets"
@@ -153,17 +154,18 @@ def dye(name):
 def dds(name, rgba, tile=True):
     size = len(rgba)
     levels = size.bit_length()
-    header = [124, 0x2100F, size, size, size * 4, 0, levels] + [0] * 11
-    header += [32, 0x41, 0, 32, 255, 65280, 16711680, 4278190080, 0x401008, 0, 0, 0, 0]
+    header = [124, 0xA1007, size, size, size * size, 0, levels] + [0] * 11
+    header += [32, 4, int.from_bytes(b"DX10", "little")] + [0] * 5
+    header += [0x401008, 0, 0, 0, 0, 98 if name.endswith("_ng") else 99, 3, 0, 1, 0]
     with (OUT / (name + ".dds")).open("wb") as f:
-        f.write(b"DDS " + pack("<31I", *header))
+        f.write(b"DDS " + pack("<36I", *header))
         for _ in range(levels):
             if tile:
                 edge = np.mean([np.rot90(rgba, i)[0] for i in range(4)], axis=0)
                 edge = (edge + edge[::-1]) * 0.5
                 for i in range(4):
                     np.rot90(rgba, i)[0] = edge
-            f.write(rgba.tobytes())
+            f.write(compress(rgba, tile))
             if size > 1:
                 size //= 2
                 rgba = rgba.reshape(size, 2, size, 2, 4).mean((1, 3)).astype("uint8")
