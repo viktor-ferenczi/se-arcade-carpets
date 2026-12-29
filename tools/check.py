@@ -174,7 +174,11 @@ def main():
     blocks = {
         b.findtext("Id/SubtypeId"): b for b in root.findall("CubeBlocks/Definition")
     }
-    assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 328
+    assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 168
+    assert {p.stem for p in (MOD / "Models/ArcadeCarpets").glob("*.mwm")} == set(blocks)
+    assert {
+        p.stem for p in (MOD / "Textures/ArcadeCarpets").glob("ArcadeCarpets*.dds")
+    } == {b.findtext("BlockPairName") for b in blocks.values()}
     groups = root.findall("BlockVariantGroups/BlockVariantGroup")
     assert len(groups) == 22
     assert sorted(
@@ -244,22 +248,16 @@ def main():
             "CenterPanel",
             "HalfCenterPanel",
         ):
-            for d, widths in [
-                (1, [1]),
-                (2, [1, 2] if "Panel" in kind else [1]),
-                (3, [1, 2, 3]),
-                (5, [1, 2, 3, 5]),
-            ]:
-                for w in widths:
-                    for grid in ("Large", "Small"):
-                        base = f"ArcadeCarpets{pattern}{kind}{w}x{d}"
-                        remaining.remove(base + grid)
-                        b = blocks[base + grid]
-                        assert (
-                            b.findtext("BlockPairName") == base
-                            and b.findtext("CubeSize") == grid
-                        )
-                        verify(b, pattern, kind, w, d, grid)
+            for w, d in ((1, 1), (3, 3), (3, 5)):
+                for grid in ("Large", "Small"):
+                    base = f"ArcadeCarpets{pattern}{kind}{w}x{d}"
+                    remaining.remove(base + grid)
+                    b = blocks[base + grid]
+                    assert (
+                        b.findtext("BlockPairName") == base
+                        and b.findtext("CubeSize") == grid
+                    )
+                    verify(b, pattern, kind, w, d, grid)
     assert len(remaining) == 96
     for name in sorted(remaining):
         check_surface(blocks[name])
@@ -279,7 +277,9 @@ def main():
                 == 18
             )
     edges("Pile_ng")
-    print("PASS: 328 meshes and UV maps, 22 groups, 50 mip levels at four rotations")
+    print(
+        f"PASS: {len(blocks)} meshes and UV maps, 22 groups, 50 mip levels at four rotations"
+    )
 
 
 if __name__ == "__main__":

@@ -83,18 +83,23 @@ def platform(entities, size, number, owner):
                 subtype = f"ArcadeCarpets{pattern}{kind}{w}x{d}{size}"
                 place(subtype, x + i, 0, z + j, slate, orientation)
 
-            # Five-cell pieces fill an 11-cell run. The adjacent run turns
-            # three pieces through 90 degrees to expose any change of phase.
-            for w, j in [(1, 0), (2, 1), (3, 3), (5, 6)]:
-                tile(w, 5, 0, j)
-            tile(1, 1, 5, 0)
-            tile(1, 2, 6, 0)
-            tile(1, 3, 5, 1)
-            tile(2, 3, 5, 2)
-            tile(3, 3, 5, 4)
-            tile(1, 3, 5, 7, "Forward")
-            tile(2, 3, 6, 7, "Backward")
-            tile(1, 3, 5, 10, "Right")
+            # Turn adjacent pieces to show how the print lines up across seams.
+            tile(3, 5, 0, 0)
+            tile(3, 3, 5, 0, "Forward")
+            tile(3, 3, 0, 3, "Backward")
+            tile(3, 5, 3, 3, "Right")
+            tile(3, 5, 0, 6, "Forward")
+            tile(3, 5, 3, 6, "Backward")
+            for i in range(6, 8):
+                for j in range(6, 11):
+                    tile(
+                        1,
+                        1,
+                        i,
+                        j,
+                        ("Forward", "Right", "Backward", "Left")[(i + j) % 4],
+                    )
+
         # Center panels attach to vertical rails, not to the deck below.
         start = -22 if row == 0 else 13
 
@@ -105,12 +110,9 @@ def platform(entities, size, number, owner):
             for dx in range(11):
                 rail(x + dx, 0)
                 rail(x + dx, 6)
-            for dz, sizes in [
-                (1, [(1, 5), (2, 5), (3, 5), (5, 5)]),
-                (7, [(1, 3), (2, 3), (3, 3), (1, 1), (1, 2), (2, 2)]),
-            ]:
-                offset = 0
-                for w, d in sizes:
+            for dz, depth in ((1, 5), (7, 3)):
+                for offset in (0, 3, 6, 9, 10):
+                    w, d = (3, depth) if offset < 9 else (1, 1)
                     place(
                         f"ArcadeCarpets{pattern}{kind}{w}x{d}{size}",
                         x + offset,
@@ -118,7 +120,6 @@ def platform(entities, size, number, owner):
                         start + dz,
                         slate,
                     )
-                    offset += w
         profiles = [kind + key for kind, group in PROFILES.items() for key in group]
         for i, profile in enumerate(profiles):
             x = 7 + i % 9
@@ -133,8 +134,7 @@ def platform(entities, size, number, owner):
                     f"ArcadeCarpets{pattern}{kind}1x{run}{size}", x, 0, start + 6, slate
                 )
                 place(f"ArcadeCarpets{pattern}Block1x1{size}", x, 0, start + 5, slate)
-        for x, kind in [(14, "Panel"), (16, "HalfPanel")]:
-            place(f"ArcadeCarpets{pattern}{kind}2x2{size}", x, 0, start + 6, slate)
+        place(f"ArcadeCarpets{pattern}Panel3x3{size}", 14, 0, start + 6, slate)
 
         # Attach the panels to the deck edges so players can fly underneath.
         for x in (-21, 19):

@@ -12419,337 +12419,449 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x5Large</SubtypeName>
           <Min x="-17" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock2x5Large</SubtypeName>
-          <Min x="-17" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x3Large</SubtypeName>
+          <Min x="-12" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x3Large</SubtypeName>
+          <Min x="-17" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingBlock3x5Large</SubtypeName>
-          <Min x="-17" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-14" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x5Large</SubtypeName>
           <Min x="-17" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x5Large</SubtypeName>
+          <Min x="-14" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
-          <Min x="-12" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x2Large</SubtypeName>
-          <Min x="-11" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x3Large</SubtypeName>
-          <Min x="-12" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock2x3Large</SubtypeName>
-          <Min x="-12" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock3x3Large</SubtypeName>
-          <Min x="-12" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x3Large</SubtypeName>
-          <Min x="-12" y="0" z="-4" />
+          <Min x="-11" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock2x3Large</SubtypeName>
-          <Min x="-11" y="0" z="-4" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x3Large</SubtypeName>
-          <Min x="-12" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="-5" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="-4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="-1" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Large</SubtypeName>
           <Min x="-8" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock2x5Large</SubtypeName>
-          <Min x="-8" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x3Large</SubtypeName>
+          <Min x="-3" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x3Large</SubtypeName>
+          <Min x="-8" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Large</SubtypeName>
-          <Min x="-8" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-5" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Large</SubtypeName>
           <Min x="-8" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Large</SubtypeName>
+          <Min x="-5" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
-          <Min x="-3" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x2Large</SubtypeName>
-          <Min x="-2" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x3Large</SubtypeName>
-          <Min x="-3" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock2x3Large</SubtypeName>
-          <Min x="-3" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x3Large</SubtypeName>
-          <Min x="-3" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x3Large</SubtypeName>
-          <Min x="-3" y="0" z="-4" />
+          <Min x="-2" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock2x3Large</SubtypeName>
-          <Min x="-2" y="0" z="-4" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x3Large</SubtypeName>
-          <Min x="-3" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="-5" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="-4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="-1" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x5Large</SubtypeName>
           <Min x="1" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x5Large</SubtypeName>
-          <Min x="1" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Large</SubtypeName>
+          <Min x="6" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Large</SubtypeName>
+          <Min x="1" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingPanel3x5Large</SubtypeName>
-          <Min x="1" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="4" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x5Large</SubtypeName>
           <Min x="1" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x5Large</SubtypeName>
+          <Min x="4" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
-          <Min x="6" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x2Large</SubtypeName>
-          <Min x="7" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x3Large</SubtypeName>
-          <Min x="6" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x3Large</SubtypeName>
-          <Min x="6" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Large</SubtypeName>
-          <Min x="6" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x3Large</SubtypeName>
-          <Min x="6" y="0" z="-4" />
+          <Min x="7" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x3Large</SubtypeName>
-          <Min x="7" y="0" z="-4" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x3Large</SubtypeName>
-          <Min x="6" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="-5" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="-4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="-1" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Large</SubtypeName>
           <Min x="10" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x5Large</SubtypeName>
-          <Min x="10" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x3Large</SubtypeName>
+          <Min x="15" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x3Large</SubtypeName>
+          <Min x="10" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Large</SubtypeName>
-          <Min x="10" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="13" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Large</SubtypeName>
           <Min x="10" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Large</SubtypeName>
+          <Min x="13" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
-          <Min x="15" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x2Large</SubtypeName>
-          <Min x="16" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x3Large</SubtypeName>
-          <Min x="15" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x3Large</SubtypeName>
-          <Min x="15" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x3Large</SubtypeName>
-          <Min x="15" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x3Large</SubtypeName>
-          <Min x="15" y="0" z="-4" />
+          <Min x="16" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x3Large</SubtypeName>
-          <Min x="16" y="0" z="-4" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="-5" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="-4" />
           <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x3Large</SubtypeName>
-          <Min x="15" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="-1" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -12909,15 +13021,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x5Large</SubtypeName>
           <Min x="-17" y="0" z="-21" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel2x5Large</SubtypeName>
-          <Min x="-16" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -12930,22 +13035,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x5Large</SubtypeName>
           <Min x="-11" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x3Large</SubtypeName>
-          <Min x="-17" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Large</SubtypeName>
+          <Min x="-8" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel2x3Large</SubtypeName>
-          <Min x="-16" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Large</SubtypeName>
+          <Min x="-7" y="0" z="-21" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x3Large</SubtypeName>
+          <Min x="-17" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -12958,22 +13070,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x3Large</SubtypeName>
           <Min x="-11" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x2Large</SubtypeName>
-          <Min x="-10" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Large</SubtypeName>
+          <Min x="-8" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel2x2Large</SubtypeName>
-          <Min x="-9" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Large</SubtypeName>
+          <Min x="-7" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13133,15 +13245,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x5Large</SubtypeName>
           <Min x="-5" y="0" z="-21" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel2x5Large</SubtypeName>
-          <Min x="-4" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13154,22 +13259,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x5Large</SubtypeName>
           <Min x="1" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x3Large</SubtypeName>
-          <Min x="-5" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="4" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel2x3Large</SubtypeName>
-          <Min x="-4" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="5" y="0" z="-21" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x3Large</SubtypeName>
+          <Min x="-5" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13182,22 +13294,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x3Large</SubtypeName>
           <Min x="1" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x2Large</SubtypeName>
-          <Min x="2" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="4" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel2x2Large</SubtypeName>
-          <Min x="3" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="5" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13420,15 +13532,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x2Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Large</SubtypeName>
           <Min x="14" y="0" z="-16" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x2Large</SubtypeName>
-          <Min x="16" y="0" z="-16" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13448,337 +13553,449 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserBlock3x5Large</SubtypeName>
           <Min x="-17" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock2x5Large</SubtypeName>
-          <Min x="-17" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserBlock3x3Large</SubtypeName>
+          <Min x="-12" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock3x3Large</SubtypeName>
+          <Min x="-17" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserBlock3x5Large</SubtypeName>
-          <Min x="-17" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-14" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserBlock3x5Large</SubtypeName>
           <Min x="-17" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock3x5Large</SubtypeName>
+          <Min x="-14" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-11" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
-          <Min x="-12" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x2Large</SubtypeName>
-          <Min x="-11" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x3Large</SubtypeName>
-          <Min x="-12" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock2x3Large</SubtypeName>
-          <Min x="-12" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock3x3Large</SubtypeName>
-          <Min x="-12" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x3Large</SubtypeName>
-          <Min x="-12" y="0" z="8" />
+          <Min x="-11" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock2x3Large</SubtypeName>
-          <Min x="-11" y="0" z="8" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x3Large</SubtypeName>
-          <Min x="-12" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="7" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Large</SubtypeName>
+          <Min x="-10" y="0" z="11" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Large</SubtypeName>
           <Min x="-8" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock2x5Large</SubtypeName>
-          <Min x="-8" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x3Large</SubtypeName>
+          <Min x="-3" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x3Large</SubtypeName>
+          <Min x="-8" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Large</SubtypeName>
-          <Min x="-8" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-5" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Large</SubtypeName>
           <Min x="-8" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Large</SubtypeName>
+          <Min x="-5" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-2" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
-          <Min x="-3" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x2Large</SubtypeName>
-          <Min x="-2" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x3Large</SubtypeName>
-          <Min x="-3" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock2x3Large</SubtypeName>
-          <Min x="-3" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x3Large</SubtypeName>
-          <Min x="-3" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x3Large</SubtypeName>
-          <Min x="-3" y="0" z="8" />
+          <Min x="-2" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock2x3Large</SubtypeName>
-          <Min x="-2" y="0" z="8" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x3Large</SubtypeName>
-          <Min x="-3" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="7" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Large</SubtypeName>
+          <Min x="-1" y="0" z="11" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel3x5Large</SubtypeName>
           <Min x="1" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x5Large</SubtypeName>
-          <Min x="1" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserPanel3x3Large</SubtypeName>
+          <Min x="6" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel3x3Large</SubtypeName>
+          <Min x="1" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserPanel3x5Large</SubtypeName>
-          <Min x="1" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="4" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserPanel3x5Large</SubtypeName>
           <Min x="1" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel3x5Large</SubtypeName>
+          <Min x="4" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="7" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
-          <Min x="6" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x2Large</SubtypeName>
-          <Min x="7" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x3Large</SubtypeName>
-          <Min x="6" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x3Large</SubtypeName>
-          <Min x="6" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel3x3Large</SubtypeName>
-          <Min x="6" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x3Large</SubtypeName>
-          <Min x="6" y="0" z="8" />
+          <Min x="7" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x3Large</SubtypeName>
-          <Min x="7" y="0" z="8" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x3Large</SubtypeName>
-          <Min x="6" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="7" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Large</SubtypeName>
+          <Min x="8" y="0" z="11" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Large</SubtypeName>
           <Min x="10" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x5Large</SubtypeName>
-          <Min x="10" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x3Large</SubtypeName>
+          <Min x="15" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x3Large</SubtypeName>
+          <Min x="10" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Large</SubtypeName>
-          <Min x="10" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="13" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Large</SubtypeName>
           <Min x="10" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Large</SubtypeName>
+          <Min x="13" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="16" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
-          <Min x="15" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x2Large</SubtypeName>
-          <Min x="16" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x3Large</SubtypeName>
-          <Min x="15" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x3Large</SubtypeName>
-          <Min x="15" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x3Large</SubtypeName>
-          <Min x="15" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x3Large</SubtypeName>
-          <Min x="15" y="0" z="8" />
+          <Min x="16" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x3Large</SubtypeName>
-          <Min x="16" y="0" z="8" />
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="7" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="8" />
           <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x3Large</SubtypeName>
-          <Min x="15" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Large</SubtypeName>
+          <Min x="17" y="0" z="11" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13938,15 +14155,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x5Large</SubtypeName>
           <Min x="-17" y="0" z="14" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel2x5Large</SubtypeName>
-          <Min x="-16" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13959,22 +14169,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x5Large</SubtypeName>
           <Min x="-11" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x3Large</SubtypeName>
-          <Min x="-17" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Large</SubtypeName>
+          <Min x="-8" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel2x3Large</SubtypeName>
-          <Min x="-16" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Large</SubtypeName>
+          <Min x="-7" y="0" z="14" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x3Large</SubtypeName>
+          <Min x="-17" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -13987,22 +14204,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x3Large</SubtypeName>
           <Min x="-11" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x2Large</SubtypeName>
-          <Min x="-10" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Large</SubtypeName>
+          <Min x="-8" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel2x2Large</SubtypeName>
-          <Min x="-9" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Large</SubtypeName>
+          <Min x="-7" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -14162,15 +14379,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x5Large</SubtypeName>
           <Min x="-5" y="0" z="14" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel2x5Large</SubtypeName>
-          <Min x="-4" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -14183,22 +14393,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel5x5Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x5Large</SubtypeName>
           <Min x="1" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x3Large</SubtypeName>
-          <Min x="-5" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="4" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel2x3Large</SubtypeName>
-          <Min x="-4" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="5" y="0" z="14" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x3Large</SubtypeName>
+          <Min x="-5" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -14211,22 +14428,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x3Large</SubtypeName>
           <Min x="1" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x2Large</SubtypeName>
-          <Min x="2" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="4" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel2x2Large</SubtypeName>
-          <Min x="3" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Large</SubtypeName>
+          <Min x="5" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -14449,15 +14666,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x2Large</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserPanel3x3Large</SubtypeName>
           <Min x="14" y="0" z="19" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x2Large</SubtypeName>
-          <Min x="16" y="0" z="19" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -26664,337 +26874,449 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x5Small</SubtypeName>
           <Min x="-17" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock2x5Small</SubtypeName>
-          <Min x="-17" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x3Small</SubtypeName>
+          <Min x="-12" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x3Small</SubtypeName>
+          <Min x="-17" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingBlock3x5Small</SubtypeName>
-          <Min x="-17" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-14" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x5Small</SubtypeName>
           <Min x="-17" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock3x5Small</SubtypeName>
+          <Min x="-14" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
-          <Min x="-12" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x2Small</SubtypeName>
-          <Min x="-11" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x3Small</SubtypeName>
-          <Min x="-12" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock2x3Small</SubtypeName>
-          <Min x="-12" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock3x3Small</SubtypeName>
-          <Min x="-12" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x3Small</SubtypeName>
-          <Min x="-12" y="0" z="-4" />
+          <Min x="-11" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock2x3Small</SubtypeName>
-          <Min x="-11" y="0" z="-4" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingBlock1x3Small</SubtypeName>
-          <Min x="-12" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="-5" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="-4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="-1" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Small</SubtypeName>
           <Min x="-8" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock2x5Small</SubtypeName>
-          <Min x="-8" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x3Small</SubtypeName>
+          <Min x="-3" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x3Small</SubtypeName>
+          <Min x="-8" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Small</SubtypeName>
-          <Min x="-8" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-5" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Small</SubtypeName>
           <Min x="-8" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x5Small</SubtypeName>
+          <Min x="-5" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
-          <Min x="-3" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x2Small</SubtypeName>
-          <Min x="-2" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x3Small</SubtypeName>
-          <Min x="-3" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock2x3Small</SubtypeName>
-          <Min x="-3" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock3x3Small</SubtypeName>
-          <Min x="-3" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x3Small</SubtypeName>
-          <Min x="-3" y="0" z="-4" />
+          <Min x="-2" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock2x3Small</SubtypeName>
-          <Min x="-2" y="0" z="-4" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x3Small</SubtypeName>
-          <Min x="-3" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="-5" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="-4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="-1" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x5Small</SubtypeName>
           <Min x="1" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x5Small</SubtypeName>
-          <Min x="1" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Small</SubtypeName>
+          <Min x="6" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Small</SubtypeName>
+          <Min x="1" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingPanel3x5Small</SubtypeName>
-          <Min x="1" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="4" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x5Small</SubtypeName>
           <Min x="1" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x5Small</SubtypeName>
+          <Min x="4" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
-          <Min x="6" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x2Small</SubtypeName>
-          <Min x="7" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x3Small</SubtypeName>
-          <Min x="6" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x3Small</SubtypeName>
-          <Min x="6" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Small</SubtypeName>
-          <Min x="6" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x3Small</SubtypeName>
-          <Min x="6" y="0" z="-4" />
+          <Min x="7" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x3Small</SubtypeName>
-          <Min x="7" y="0" z="-4" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel1x3Small</SubtypeName>
-          <Min x="6" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="-5" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="-4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="-1" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Small</SubtypeName>
           <Min x="10" y="0" z="-11" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x5Small</SubtypeName>
-          <Min x="10" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x3Small</SubtypeName>
+          <Min x="15" y="0" z="-11" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x3Small</SubtypeName>
+          <Min x="10" y="0" z="-8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Small</SubtypeName>
-          <Min x="10" y="0" z="-8" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="13" y="0" z="-8" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Small</SubtypeName>
           <Min x="10" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x5Small</SubtypeName>
+          <Min x="13" y="0" z="-5" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="-5" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="-4" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="-3" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="-2" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
-          <Min x="15" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x2Small</SubtypeName>
-          <Min x="16" y="0" z="-11" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x3Small</SubtypeName>
-          <Min x="15" y="0" z="-10" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x3Small</SubtypeName>
-          <Min x="15" y="0" z="-9" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel3x3Small</SubtypeName>
-          <Min x="15" y="0" z="-7" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x3Small</SubtypeName>
-          <Min x="15" y="0" z="-4" />
+          <Min x="16" y="0" z="-1" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x3Small</SubtypeName>
-          <Min x="16" y="0" z="-4" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="-5" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="-4" />
           <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x3Small</SubtypeName>
-          <Min x="15" y="0" z="-1" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="-3" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="-2" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="-1" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27154,15 +27476,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x5Small</SubtypeName>
           <Min x="-17" y="0" z="-21" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel2x5Small</SubtypeName>
-          <Min x="-16" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27175,22 +27490,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x5Small</SubtypeName>
           <Min x="-11" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x3Small</SubtypeName>
-          <Min x="-17" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Small</SubtypeName>
+          <Min x="-8" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel2x3Small</SubtypeName>
-          <Min x="-16" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Small</SubtypeName>
+          <Min x="-7" y="0" z="-21" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x3Small</SubtypeName>
+          <Min x="-17" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27203,22 +27525,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel3x3Small</SubtypeName>
           <Min x="-11" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x2Small</SubtypeName>
-          <Min x="-10" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Small</SubtypeName>
+          <Min x="-8" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingCenterPanel2x2Small</SubtypeName>
-          <Min x="-9" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingCenterPanel1x1Small</SubtypeName>
+          <Min x="-7" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27378,15 +27700,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x5Small</SubtypeName>
           <Min x="-5" y="0" z="-21" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel2x5Small</SubtypeName>
-          <Min x="-4" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27399,22 +27714,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x5Small</SubtypeName>
           <Min x="1" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x3Small</SubtypeName>
-          <Min x="-5" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="4" y="0" z="-21" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel2x3Small</SubtypeName>
-          <Min x="-4" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="5" y="0" z="-21" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x3Small</SubtypeName>
+          <Min x="-5" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27427,22 +27749,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel3x3Small</SubtypeName>
           <Min x="1" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x2Small</SubtypeName>
-          <Min x="2" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="4" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel2x2Small</SubtypeName>
-          <Min x="3" y="0" z="-15" />
+          <SubtypeName>ArcadeCarpetsBowlingHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="5" y="0" z="-15" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27665,15 +27987,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingPanel2x2Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsBowlingPanel3x3Small</SubtypeName>
           <Min x="14" y="0" z="-16" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsBowlingHalfPanel2x2Small</SubtypeName>
-          <Min x="16" y="0" z="-16" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -27693,337 +28008,449 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserBlock3x5Small</SubtypeName>
           <Min x="-17" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock2x5Small</SubtypeName>
-          <Min x="-17" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserBlock3x3Small</SubtypeName>
+          <Min x="-12" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock3x3Small</SubtypeName>
+          <Min x="-17" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserBlock3x5Small</SubtypeName>
-          <Min x="-17" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-14" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserBlock3x5Small</SubtypeName>
           <Min x="-17" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock3x5Small</SubtypeName>
+          <Min x="-14" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-11" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
-          <Min x="-12" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x2Small</SubtypeName>
-          <Min x="-11" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x3Small</SubtypeName>
-          <Min x="-12" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock2x3Small</SubtypeName>
-          <Min x="-12" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock3x3Small</SubtypeName>
-          <Min x="-12" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x3Small</SubtypeName>
-          <Min x="-12" y="0" z="8" />
+          <Min x="-11" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock2x3Small</SubtypeName>
-          <Min x="-11" y="0" z="8" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserBlock1x3Small</SubtypeName>
-          <Min x="-12" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="7" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserBlock1x1Small</SubtypeName>
+          <Min x="-10" y="0" z="11" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Small</SubtypeName>
           <Min x="-8" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock2x5Small</SubtypeName>
-          <Min x="-8" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x3Small</SubtypeName>
+          <Min x="-3" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x3Small</SubtypeName>
+          <Min x="-8" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Small</SubtypeName>
-          <Min x="-8" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="-5" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Small</SubtypeName>
           <Min x="-8" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x5Small</SubtypeName>
+          <Min x="-5" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-2" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
-          <Min x="-3" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x2Small</SubtypeName>
-          <Min x="-2" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x3Small</SubtypeName>
-          <Min x="-3" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock2x3Small</SubtypeName>
-          <Min x="-3" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock3x3Small</SubtypeName>
-          <Min x="-3" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x3Small</SubtypeName>
-          <Min x="-3" y="0" z="8" />
+          <Min x="-2" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock2x3Small</SubtypeName>
-          <Min x="-2" y="0" z="8" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x3Small</SubtypeName>
-          <Min x="-3" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="7" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfBlock1x1Small</SubtypeName>
+          <Min x="-1" y="0" z="11" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel3x5Small</SubtypeName>
           <Min x="1" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x5Small</SubtypeName>
-          <Min x="1" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserPanel3x3Small</SubtypeName>
+          <Min x="6" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel3x3Small</SubtypeName>
+          <Min x="1" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserPanel3x5Small</SubtypeName>
-          <Min x="1" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="4" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserPanel3x5Small</SubtypeName>
           <Min x="1" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel3x5Small</SubtypeName>
+          <Min x="4" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="7" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
-          <Min x="6" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x2Small</SubtypeName>
-          <Min x="7" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x3Small</SubtypeName>
-          <Min x="6" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x3Small</SubtypeName>
-          <Min x="6" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel3x3Small</SubtypeName>
-          <Min x="6" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x3Small</SubtypeName>
-          <Min x="6" y="0" z="8" />
+          <Min x="7" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x3Small</SubtypeName>
-          <Min x="7" y="0" z="8" />
-          <BlockOrientation Forward="Backward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel1x3Small</SubtypeName>
-          <Min x="6" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="7" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="8" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserPanel1x1Small</SubtypeName>
+          <Min x="8" y="0" z="11" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Small</SubtypeName>
           <Min x="10" y="0" z="1" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x5Small</SubtypeName>
-          <Min x="10" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x3Small</SubtypeName>
+          <Min x="15" y="0" z="1" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x3Small</SubtypeName>
+          <Min x="10" y="0" z="4" />
+          <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Small</SubtypeName>
-          <Min x="10" y="0" z="4" />
-          <BlockOrientation Forward="Left" Up="Up" />
+          <Min x="13" y="0" z="4" />
+          <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Small</SubtypeName>
           <Min x="10" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x5Small</SubtypeName>
+          <Min x="13" y="0" z="7" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="7" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="8" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="9" />
+          <BlockOrientation Forward="Backward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="16" y="0" z="10" />
           <BlockOrientation Forward="Left" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
           <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
-          <Min x="15" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x2Small</SubtypeName>
-          <Min x="16" y="0" z="1" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x3Small</SubtypeName>
-          <Min x="15" y="0" z="2" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x3Small</SubtypeName>
-          <Min x="15" y="0" z="3" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel3x3Small</SubtypeName>
-          <Min x="15" y="0" z="5" />
-          <BlockOrientation Forward="Left" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x3Small</SubtypeName>
-          <Min x="15" y="0" z="8" />
+          <Min x="16" y="0" z="11" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x3Small</SubtypeName>
-          <Min x="16" y="0" z="8" />
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="7" />
+          <BlockOrientation Forward="Right" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="8" />
           <BlockOrientation Forward="Backward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x3Small</SubtypeName>
-          <Min x="15" y="0" z="11" />
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="9" />
+          <BlockOrientation Forward="Left" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="10" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfPanel1x1Small</SubtypeName>
+          <Min x="17" y="0" z="11" />
           <BlockOrientation Forward="Right" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28183,15 +28610,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x5Small</SubtypeName>
           <Min x="-17" y="0" z="14" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel2x5Small</SubtypeName>
-          <Min x="-16" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28204,22 +28624,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x5Small</SubtypeName>
           <Min x="-11" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x3Small</SubtypeName>
-          <Min x="-17" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Small</SubtypeName>
+          <Min x="-8" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel2x3Small</SubtypeName>
-          <Min x="-16" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Small</SubtypeName>
+          <Min x="-7" y="0" z="14" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x3Small</SubtypeName>
+          <Min x="-17" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28232,22 +28659,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel3x3Small</SubtypeName>
           <Min x="-11" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x2Small</SubtypeName>
-          <Min x="-10" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Small</SubtypeName>
+          <Min x="-8" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserCenterPanel2x2Small</SubtypeName>
-          <Min x="-9" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserCenterPanel1x1Small</SubtypeName>
+          <Min x="-7" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28407,15 +28834,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x5Small</SubtypeName>
           <Min x="-5" y="0" z="14" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel2x5Small</SubtypeName>
-          <Min x="-4" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28428,22 +28848,29 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel5x5Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x5Small</SubtypeName>
           <Min x="1" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x3Small</SubtypeName>
-          <Min x="-5" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="4" y="0" z="14" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel2x3Small</SubtypeName>
-          <Min x="-4" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="5" y="0" z="14" />
+          <BlockOrientation Forward="Forward" Up="Up" />
+          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
+          <BuiltBy>144115188075855895</BuiltBy>
+        </MyObjectBuilder_CubeBlock>
+        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x3Small</SubtypeName>
+          <Min x="-5" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28456,22 +28883,22 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel3x3Small</SubtypeName>
           <Min x="1" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x2Small</SubtypeName>
-          <Min x="2" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="4" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel2x2Small</SubtypeName>
-          <Min x="3" y="0" z="20" />
+          <SubtypeName>ArcadeCarpetsLaserHalfCenterPanel1x1Small</SubtypeName>
+          <Min x="5" y="0" z="20" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>
@@ -28694,15 +29121,8 @@
           <BuiltBy>144115188075855895</BuiltBy>
         </MyObjectBuilder_CubeBlock>
         <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserPanel2x2Small</SubtypeName>
+          <SubtypeName>ArcadeCarpetsLaserPanel3x3Small</SubtypeName>
           <Min x="14" y="0" z="19" />
-          <BlockOrientation Forward="Forward" Up="Up" />
-          <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
-          <BuiltBy>144115188075855895</BuiltBy>
-        </MyObjectBuilder_CubeBlock>
-        <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
-          <SubtypeName>ArcadeCarpetsLaserHalfPanel2x2Small</SubtypeName>
-          <Min x="16" y="0" z="19" />
           <BlockOrientation Forward="Forward" Up="Up" />
           <ColorMaskHSV x="0.61" y="-0.45" z="-0.39" />
           <BuiltBy>144115188075855895</BuiltBy>

@@ -4,7 +4,7 @@ Two original carpet prints for Space Engineers 1. Bowling has speckled rings and
 
 ![Bowling on the left and Laser on the right, with full blocks, half blocks and panels](docs/floors.png)
 
-The Blender preview uses the shipped meshes and color maps. Each top platform joins a 2×3 block to a 1×3 block turned 180°. The steps are 1×3 half blocks and panels turned 90°. The blue-gray paint and lighting are illustrative.
+The Blender preview uses the shipped meshes and color maps. Each platform uses one 3×3 block. The steps show 1×1 half blocks and panels turned in different directions. The blue-gray paint and lighting are illustrative.
 
 ## Install and build
 
@@ -17,15 +17,8 @@ All dimensions are in grid cells. Both prints support large and small grids. Hal
 | Block or full panel | Half-panel coverage | Cells reserved for a half panel |
 | --- | --- | --- |
 | 1×1 | ½×1 | 1×1 |
-| 1×2 | ½×2 | 1×2 |
-| 1×3 | ½×3 | 1×3 |
-| 2×2 (panels only) | 1×2 | 1×2 |
-| 2×3 | 1×3 | 1×3 |
 | 3×3 | 1½×3 | 2×3 |
-| 1×5 | ½×5 | 1×5 |
-| 2×5 | 1×5 | 1×5 |
 | 3×5 | 1½×5 | 2×5 |
-| 5×5 | 2½×5 | 3×5 |
 
 | Piece | Coverage | Carpet |
 | --- | --- | --- |
@@ -39,11 +32,11 @@ All dimensions are in grid cells. Both prints support large and small grids. Hal
 
 ![Bowling stairs, Laser slopes and a selection of curved and angled panels](docs/shapes.png)
 
-Each print has 82 pieces on each grid. The 22 light armor panel shapes include four flat profiles, six side and quarter panels, eight sloped panels and four rounded panels. Each flat profile comes in ten sizes. A single 5×5 panel can replace 25 one-cell panels.
+Each print has 42 pieces on each grid. The 22 light armor panel shapes include four flat profiles, six side and quarter panels, eight sloped panels and four rounded panels. Each flat profile comes in three sizes. A single 3×3 panel can replace nine one-cell panels.
 
 The sides and underside of each solid block use the game's paintable light armor panel material. Paint leaves the carpet colors intact. Each pattern repeats once per grid cell and lines up across quarter turns. Place matching prints at the same height.
 
-A 3×5 half panel covers 1½×5 cells. SE reserves the full 2×5 bounding box, so another panel cannot occupy the unused half cell. A 2×2, 2×3 or 2×5 half panel has the same footprint as a 1×2, 1×3 or 1×5 panel.
+A 3×5 half panel covers 1½×5 cells. SE reserves the full 2×5 bounding box, so another panel cannot occupy the unused half cell.
 
 ## Mounting and air pressure
 
@@ -53,7 +46,7 @@ Full blocks seal all six sides. Half blocks seal their base. Slopes and stairs s
 
 ## Arcade Carpets Demo
 
-Subscribe to [Arcade Carpets Demo on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865664690) or use the [demo save](Arcade%20Carpets%20Demo) in this repository. The world starts in offline Creative mode and loads the [Arcade Carpets mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058). The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
+Subscribe to [Arcade Carpets Demo on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865664690) or use the [demo save](Arcade%20Carpets%20Demo) in this repository. The world starts in offline Creative mode and loads the [Arcade Carpets mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058). The two platforms show all 168 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
 
 The demo puts all 22 groups on three character toolbar pages. Bowling starts at slot 1 and Laser at slot 5. Slot 9 on page 1 holds light armor.
 

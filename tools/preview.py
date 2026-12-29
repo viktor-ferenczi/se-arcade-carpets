@@ -113,10 +113,10 @@ if detail:
         )
 else:
     for name, x in [("Bowling", -1.62), ("Laser", 1.62)]:
-        place(name, "Block", "2x3", x - 0.5, 0.65, 0.5)
-        place(name, "Block", "1x3", x + 1, 0.65, 0.5, 2)
-        place(name, "HalfBlock", "1x3", x, -1.35, 0.5, 1)
-        place(name, "Panel", "1x3", x, -2.35, 0.5, 1)
+        place(name, "Block", "3x3", x, 0.65, 0.5)
+        for i in (-1, 0, 1):
+            place(name, "HalfBlock", "1x1", x + i, -1.35, 0.5, i + 1)
+            place(name, "Panel", "1x1", x + i, -2.35, 0.5, 1 - i)
 
 bpy.ops.mesh.primitive_plane_add(size=200, location=(0, 0, -0.005))
 floor = material("Armor")

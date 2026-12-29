@@ -9,13 +9,13 @@ Remember the carpets in bowling alleys and laser tag arenas? Give your station a
 [/list]
 
 [h2]Build a floor[/h2]
-Select [b]Arcade Carpets[/b] in the [b]G menu[/b] to see all 22 groups. Drag a Bowling or Laser group to one toolbar slot and scroll to switch variants. To pick an individual piece, select one of the 11 indented categories below Arcade Carpets. Both prints work on large and small grids. Blocks come in nine sizes.
+Select [b]Arcade Carpets[/b] in the [b]G menu[/b] to see all 22 groups. Drag a Bowling or Laser group to one toolbar slot and scroll to switch variants. To pick an individual piece, select one of the 11 indented categories below Arcade Carpets. Both prints work on large and small grids. Blocks and flat panels, including half and center variants, come in three sizes.
 
-[b]1×1 · 1×2 · 1×3 · 2×3 · 3×3 · 1×5 · 2×5 · 3×5 · 5×5[/b]
+[b]1×1 · 3×3 · 3×5[/b]
 
 [list]
 [*] [b]Blocks and half-height blocks[/b] have carpet on top. Paint the metal sides and underside to match your build without changing the print.
-[*] [b]Panels[/b] come in all 22 light armor shapes. Both faces carry the print and the edges follow the cut. Flat and center panels also come in 2×2. Cover 25 cells with a single 5×5 panel.
+[*] [b]Panels[/b] come in all 22 light armor shapes. Both faces carry the print and the edges follow the cut. One 3×3 panel covers nine cells.
 [*] [b]Slopes and stairs[/b] rise one cell over a run of one, two or three cells. The carpet wraps over the stair treads and risers.
 [*] [b]Half panels[/b] keep the full length and halve the width. A 3×5 half panel covers 1½×5 cells and occupies 2×5 cells on the grid.
 [/list]
