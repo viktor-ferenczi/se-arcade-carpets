@@ -5,7 +5,7 @@
   <SessionName>Arcade Carpets Demo</SessionName>
   <WorldId>f1d08984-6595-4afe-872a-b6ab2b22ba23</WorldId>
   <SpectatorPosition>
-    <Position x="0" y="49" z="61" />
+    <Position x="0" y="95" z="98" />
     <Forward x="0" y="-0.7313537" z="-0.6819984" />
     <Up x="0" y="0.6819984" z="-0.7313537" />
   </SpectatorPosition>
@@ -14,7 +14,7 @@
   <CameraEntity>124168712738897777</CameraEntity>
   <ControlledObject>124168712738897777</ControlledObject>
   <Password />
-  <Description>Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. From left to right, compare blocks, half blocks, panels and half panels. Fly under the side panels to see their backs.</Description>
+  <Description>Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. Look along the outer rows for stairs, slopes, centered and curved panels. Fly under the side panels to see their backs.</Description>
   <LastSaveTime>2016-12-19T15:10:26.7717148+01:00</LastSaveTime>
   <SpectatorDistance>2.6</SpectatorDistance>
   <CharacterToolbar>

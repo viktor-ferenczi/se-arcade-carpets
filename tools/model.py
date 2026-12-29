@@ -1,4 +1,4 @@
-"""Write SE's indexed MWM format for a six-face Forma solid."""
+"""Write SE's indexed MWM format for carpet blocks and panels."""
 
 from pathlib import Path
 from struct import pack, pack_into, unpack_from
@@ -8,9 +8,9 @@ import subprocess
 import numpy as np
 
 
-def box(width, height, depth, cell, cells):
+def box(width, height, depth, cell, cells, centered=False):
     x = (width - cells) / 2
-    y = (height - 1) / 2
+    y = -height / 2 if centered else (height - 1) / 2
     with TemporaryDirectory() as work:
         source = Path(work) / "Carpet.forma"
         mesh = source.with_suffix(".obj")
@@ -143,6 +143,87 @@ def write(path, faces, cell, pattern, panel):
             streams["TexCoords0"] += pack("<2e", uv[u], uv[v])
             streams["Tangents"] += direction(tangent)
             streams["Binormals"] += direction(-bitangent)
+    assemble(path, streams, parts, lo, hi, collision(lo, hi), bvh(lo, hi))
+
+
+def tree(points):
+    # Quantized Bullet nodes use a negative subtree size for internal nodes.
+    lo = points.min(axis=(0, 1)) - 0.01
+    hi = points.max(axis=(0, 1)) + 0.01
+    scale = 65535 / (hi - lo)
+    nodes = []
+
+    def visit(ids):
+        slot = len(nodes)
+        nodes.append(None)
+        triangles = points[ids]
+        a = triangles.min(axis=(0, 1))
+        b = triangles.max(axis=(0, 1))
+        if len(ids) > 6:
+            axis = (b - a).argmax()
+            order = ids[triangles[:, :, axis].mean(axis=1).argsort()]
+            mid = len(order) // 2
+            visit(order[:mid])
+            visit(order[mid:])
+            ids = [slot - len(nodes)]
+        bounds = np.r_[np.floor((a - lo) * scale), np.ceil((b - lo) * scale)].astype(
+            int
+        )
+        nodes[slot] = pack(f"<i{len(ids)}i6H", len(ids), *ids, *bounds)
+
+    visit(np.arange(len(points)))
+    return blob(pack("<i9f", len(nodes), *lo, *hi, *scale) + b"".join(nodes))
+
+
+def surface(path, solid, depth, cell, pattern, hkt):
+    streams = {
+        k: bytearray()
+        for k in ("Vertices", "Normals", "TexCoords0", "Binormals", "Tangents")
+    }
+    parts = {}
+    positions = []
+
+    def unit(v):
+        length = np.linalg.norm(v)
+        if length < 1e-10:
+            raise ValueError(f"Degenerate triangle in {path}")
+        return v / length
+
+    for points, uv, carpet in solid.faces:
+        p = (points - [0.5, 0.5, depth / 2]) * cell
+        indices = parts.setdefault(pattern if carpet else "Armor", [])
+        for i in range(1, len(p) - 1):
+            order = [0, i, i + 1]
+            a, b, c = p[order]
+            normal = unit(np.cross(b - a, c - a))
+            t0, t1, t2 = uv[order]
+            tangent, bitangent = np.linalg.solve([t1 - t0, t2 - t0], [b - a, c - a])
+            tangent = unit(tangent)
+            binormal = unit(np.cross(tangent, normal))
+            if binormal @ bitangent > 0:
+                binormal = -binormal
+            for j in (0, i + 1, i):
+                indices.append(len(positions))
+                positions.append(p[j])
+                streams["Vertices"] += pack("<4e", *p[j], 1)
+                streams["Normals"] += direction(normal)
+                streams["TexCoords0"] += pack("<2e", *uv[j])
+                streams["Tangents"] += direction(tangent)
+                streams["Binormals"] += direction(binormal)
+    for k, data in streams.items():
+        streams[k] = integer(len(positions)) + data
+    points = np.array(positions)
+    triangles = points[
+        np.array([ids for group in parts.values() for ids in group])
+    ].reshape(-1, 3, 3)
+    assemble(
+        path, streams, parts, points.min(0), points.max(0), blob(hkt), tree(triangles)
+    )
+
+
+def assemble(path, streams, parts, lo, hi, collision_data, tree_data):
+    triangles = sum(len(group) for group in parts.values()) // 3
+    count = unpack_from("<i", streams["Vertices"])[0]
     zero = integer(0)
     tags = {
         "Dummies": zero,
@@ -156,14 +237,14 @@ def write(path, faces, cell, pattern, panel):
         "MeshParts": integer(len(parts))
         + b"".join(part(k, v) for k, v in parts.items()),
         "Sections": zero,
-        "ModelBvh": bvh(lo, hi),
-        "ModelInfo": pack("<ii3f", 12, 24, *(hi - lo)),
+        "ModelBvh": tree_data,
+        "ModelInfo": pack("<ii3f", triangles, count, *(hi - lo)),
         "BlendIndices": zero,
         "BlendWeights": zero,
         "Animations": zero * 2,
         "Bones": zero,
         "BoneMapping": zero,
-        "HavokCollisionGeometry": collision(lo, hi),
+        "HavokCollisionGeometry": collision_data,
         "PatternScale": pack("<f", 1),
         "LODs": zero,
     }

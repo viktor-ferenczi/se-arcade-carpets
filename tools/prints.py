@@ -190,23 +190,23 @@ def textures():
     return prints
 
 
-def icon(print_image, base, kind, w, d):
+def icon(print_image, base, kind, label):
     im = Image.new("RGBA", (128, 128))
     im.paste(print_image.resize((124, 83)), (2, 2))
     pen = ImageDraw.Draw(im)
     pen.rectangle((2, 85, 125, 124), "#122739")
     pen.text(
         (64, 104),
-        f"{w}x{d}",
-        font=ImageFont.truetype("DejaVuSans-Bold.ttf", 31),
+        label,
+        font=ImageFont.truetype("DejaVuSans-Bold.ttf", min(31, 175 // len(label))),
         anchor="mm",
         fill="white",
     )
     pen.rectangle((2, 2, 124, 28), "#122739")
     pen.text(
         (64, 15),
-        kind.replace("Half", "Half "),
-        font=ImageFont.truetype("DejaVuSans-Bold.ttf", 17),
+        kind,
+        font=ImageFont.truetype("DejaVuSans-Bold.ttf", min(17, 177 // len(kind))),
         anchor="mm",
         fill="white",
     )

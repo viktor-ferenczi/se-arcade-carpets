@@ -38,8 +38,26 @@ def check_grid(grid, definitions):
                 and "Panel" in name
                 and occupied[18 if x > 0 else -18, -1, z] == armor
             )
+    for block in grid.find("CubeBlocks"):
+        name = block.findtext("SubtypeName")
+        if name == armor:
+            continue
+        x, y, z = (int(block.find("Min").get(k)) for k in "xyz")
+        sides = {
+            m.get("Side")
+            for m in definitions[name].findall("MountPoints/MountPoint")
+            if m.get("Enabled") != "false"
+        }
+        if y == -1:
+            assert block.find("BlockOrientation").get("Forward") == "Forward"
+            assert ("Left" if x > 0 else "Right") in sides, name
+        elif "Bottom" not in sides:
+            assert block.find("BlockOrientation").get("Forward") == "Forward"
+            assert ("Front" in sides and occupied.get((x, y, z - 1)) == armor) or (
+                "Back" in sides and occupied.get((x, y, z + 1)) == armor
+            ), name
     print(
-        f"PASS {size}: {len(placed)} variants, {len(occupied)} unique cells, no overlaps"
+        f"PASS {size}: {len(placed)} variants, {len(occupied)} unique cells, no overlaps, all pieces supported"
     )
 
 

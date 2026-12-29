@@ -17,7 +17,7 @@ def text(stream):
     return stream.read(stream.read(1)[0]).decode()
 
 
-def mesh(path):
+def mesh(path, triangles=False):
     stream = BytesIO(path.read_bytes())
     assert text(stream) == "Debug" and integer(stream) == 1
     assert text(stream) == "Version:01157001"
@@ -29,28 +29,35 @@ def mesh(path):
 
     def vectors(name, n):
         tag(name)
-        assert integer(stream) == 24
+        count = integer(stream)
+        width = 3 if triangles else 4
         return (
-            np.frombuffer(stream.read(24 * n * 2), "<f2").reshape(6, 4, n).astype(float)
+            np.frombuffer(stream.read(count * n * 2), "<f2")
+            .reshape(-1, width, n)
+            .astype(float)
         )
 
     xyz = vectors("Vertices", 4)[:, :, :3]
     uv = vectors("TexCoords0", 2)
     tag("HavokCollisionGeometry")
     hull = stream.read(integer(stream))
-    corners = np.vstack(
-        [
-            np.array(unpack_from("<12f", hull, offset)).reshape(3, 4).T
-            for offset in (6942, 6991)
-        ]
-    )
-    np.testing.assert_allclose(
-        np.unique(xyz.reshape(-1, 3), axis=0),
-        corners[np.lexsort(corners.T[::-1])],
-        atol=0.0005,
-    )
+    if triangles:
+        assert b"hkpConvexVerticesShape" in hull
+    else:
+        corners = np.vstack(
+            [
+                np.array(unpack_from("<12f", hull, offset)).reshape(3, 4).T
+                for offset in (6942, 6991)
+            ]
+        )
+        np.testing.assert_allclose(
+            np.unique(xyz.reshape(-1, 3), axis=0),
+            corners[np.lexsort(corners.T[::-1])],
+            atol=0.0005,
+        )
     tag("MeshParts")
     materials = {}
+    width = xyz.shape[1]
     for _ in range(integer(stream)):
         integer(stream)
         indices = [integer(stream) for _ in range(integer(stream))]
@@ -65,7 +72,10 @@ def mesh(path):
             )
         assert integer(stream) == 0 and text(stream) == "MESH"
         for i in indices:
-            assert 0 <= i < 24 and materials.setdefault(i // 4, name) == name
+            assert (
+                0 <= i < xyz.shape[0] * width
+                and materials.setdefault(i // width, name) == name
+            )
     return xyz, uv, materials
 
 
@@ -74,11 +84,13 @@ def verify(block, pattern, kind, w, d, grid):
     assert (MOD / block.findtext("Icon").replace("\\", "/")).exists()
     assert path.stem == block.findtext("Id/SubtypeId")
     cell = 2.5 if grid == "Large" else 0.5
-    width = w / 2 if kind == "HalfPanel" else w
-    height = {"Block": 1, "HalfBlock": 0.5, "Panel": 0.04, "HalfPanel": 0.04}[kind]
+    width = w / 2 if kind.startswith("Half") and "Panel" in kind else w
+    height = {"Block": 1, "HalfBlock": 0.5}.get(kind, 0.04)
     cells = int(np.ceil(width))
     assert block.find("Size").attrib == dict(x=str(cells), y="1", z=str(d))
     low = np.array([-cells / 2, -0.5, -d / 2])
+    if "Center" in kind:
+        low[1] = -height
     xyz, uv, materials = mesh(path)
     local = xyz / cell - low
     np.testing.assert_allclose(local.min(axis=(0, 1)), 0, atol=0.00025)
@@ -117,38 +129,126 @@ def edges(name):
         assert not f.read()
 
 
+def check_surface(block):
+    path = MOD / block.findtext("Model").replace("\\", "/")
+    assert path.stem == block.findtext("Id/SubtypeId")
+    assert (MOD / block.findtext("Icon").replace("\\", "/")).is_file()
+    xyz, uv, materials = mesh(path, True)
+    depth = int(block.find("Size").get("z"))
+    scale = 2.5 if block.findtext("CubeSize") == "Large" else 0.5
+    local = xyz / scale + [0.5, 0.5, depth / 2]
+    assert np.all(local >= -0.001) and np.all(local <= [1.001, 1.001, depth + 0.001])
+    assert np.all(abs(np.linalg.det(uv[:, 1:] - uv[:, :1])) > 1e-9), path
+    normal = np.cross(xyz[:, 2] - xyz[:, 0], xyz[:, 1] - xyz[:, 0])
+    assert np.all(np.linalg.norm(normal, axis=1) > 1e-9), path
+    stairs = "Stairs" in path.stem
+    panel = "Panel" in path.stem
+    carpet = "ArcadeCarpets" + ("Bowling" if "Bowling" in path.stem else "Laser")
+    for i, face in enumerate(local):
+        top = normal[i, 1] > 0
+        riser = stairs and normal[i, 2] > 0
+        assert materials[i] == (
+            carpet if panel or top or riser else "ArcadeCarpetsArmor"
+        )
+        if not panel and (top or riser):
+            expected = face[:, [0, 2]].copy()
+            if stairs:
+                expected[:, 1] -= face[:, 1]
+            np.testing.assert_allclose(uv[i], expected, atol=0.002)
+    if stairs:
+        assert sum(normal[:, 1] > 0) == (24 if scale == 2.5 else 8)
+    if panel:
+        from collections import Counter
+
+        seams = Counter()
+        for triangle in xyz:
+            for a, b in zip(triangle, np.roll(triangle, 1, axis=0)):
+                seams[tuple(a), tuple(b)] += 1
+        assert all(
+            count == 1 and seams[b, a] == 1 for (a, b), count in seams.items()
+        ), path
+
+
 def main():
     root = ET.parse(MOD / "Data/ArcadeCarpets.sbc")
     blocks = {
         b.findtext("Id/SubtypeId"): b for b in root.findall("CubeBlocks/Definition")
     }
-    assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 144
+    assert len(blocks) == len(root.findall("CubeBlocks/Definition")) == 328
     groups = root.findall("BlockVariantGroups/BlockVariantGroup")
-    assert len(groups) == 8
+    assert len(groups) == 22
     assert sorted(
         b.get("Subtype") for g in groups for b in g.findall("Blocks/Block")
     ) == sorted(blocks)
     assert sorted(s.text for s in root.findall(".//ItemIds/string")) == sorted(
         "CubeBlock/" + k for k in blocks
     )
+    remaining = set(blocks)
+    for block in blocks.values():
+        assert block.findall("MountPoints/MountPoint")
+        assert "Plate" not in block.findtext("DisplayName")
+        for mount in block.findall("MountPoints/MountPoint"):
+            w, d = (int(block.find("Size").get(k)) for k in "xz")
+            side = mount.get("Side")
+            limit = (
+                (d, 1)
+                if side in ("Left", "Right")
+                else (w, d) if side in ("Top", "Bottom") else (w, 1)
+            )
+            for axis, maximum in zip("XY", limit):
+                assert (
+                    0
+                    <= float(mount.get("Start" + axis))
+                    < float(mount.get("End" + axis))
+                    <= maximum
+                )
     for pattern in ("Laser", "Bowling"):
         for suffix in ("_cm", "_add"):
             edges(pattern + suffix)
-        for kind in ("Block", "HalfBlock", "Panel", "HalfPanel"):
-            for d, widths in [(1, [1]), (2, [1]), (3, [1, 2, 3]), (5, [1, 2, 3, 5])]:
+        for kind in (
+            "Block",
+            "HalfBlock",
+            "Panel",
+            "HalfPanel",
+            "CenterPanel",
+            "HalfCenterPanel",
+        ):
+            for d, widths in [
+                (1, [1]),
+                (2, [1, 2] if "Panel" in kind else [1]),
+                (3, [1, 2, 3]),
+                (5, [1, 2, 3, 5]),
+            ]:
                 for w in widths:
                     for grid in ("Large", "Small"):
                         base = f"ArcadeCarpets{pattern}{kind}{w}x{d}"
+                        remaining.remove(base + grid)
                         b = blocks[base + grid]
                         assert (
                             b.findtext("BlockPairName") == base
                             and b.findtext("CubeSize") == grid
                         )
                         verify(b, pattern, kind, w, d, grid)
+    assert len(remaining) == 96
+    for name in sorted(remaining):
+        check_surface(blocks[name])
+    for pattern in ("Laser", "Bowling"):
+        for grid in ("Small", "Large"):
+            for kind in ("Slope", "Stairs"):
+                for d in (1, 2, 3):
+                    assert f"ArcadeCarpets{pattern}{kind}1x{d}{grid}" in remaining
+            assert (
+                len(
+                    [
+                        n
+                        for n in remaining
+                        if pattern in n and n.endswith(grid) and "Panel" in n
+                    ]
+                )
+                == 18
+            )
     edges("Pile_ng")
-    print(
-        "PASS: 144 meshes, hulls and UV maps, 8 groups, 50 mip levels at four rotations"
-    )
+    print("PASS: 328 meshes and UV maps, 22 groups, 50 mip levels at four rotations")
 
 
 if __name__ == "__main__":

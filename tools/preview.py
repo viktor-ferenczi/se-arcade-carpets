@@ -57,12 +57,15 @@ mats = {name: material(name) for name in ("Armor", "Laser", "Bowling")}
 
 def place(print_name, kind, size, x, y, z, rotation=0):
     name = f"ArcadeCarpets{print_name}{kind}{size}Large"
-    xyz, uv, materials = mesh(MOD / "Models/ArcadeCarpets" / (name + ".mwm"))
+    triangles = kind in ("Stairs", "Slope", "RoundPanel", "SidePanel", "SlopedPanel")
+    xyz, uv, materials = mesh(MOD / "Models/ArcadeCarpets" / (name + ".mwm"), triangles)
     data = bpy.data.meshes.new(name)
     points = xyz.reshape(-1, 3)[:, [0, 2, 1]] * [0.4, -0.4, 0.4]
-    data.from_pydata(
-        points.tolist(), [], [list(range(j, j + 4)) for j in range(0, 24, 4)]
-    )
+    width = xyz.shape[1]
+    faces = np.arange(len(points)).reshape(-1, width)
+    if triangles:
+        faces = faces[:, ::-1]
+    data.from_pydata(points.tolist(), [], faces.tolist())
     layer = data.uv_layers.new()
     for loop in data.loops:
         layer.data[loop.index].uv = uv.reshape(-1, 2)[loop.vertex_index]
@@ -76,11 +79,44 @@ def place(print_name, kind, size, x, y, z, rotation=0):
     obj.rotation_euler.z = rotation * np.pi / 2
 
 
-for name, x in [("Bowling", -1.62), ("Laser", 1.62)]:
-    place(name, "Block", "2x3", x - 0.5, 0.65, 0.5)
-    place(name, "Block", "1x3", x + 1, 0.65, 0.5, 2)
-    place(name, "HalfBlock", "1x3", x, -1.35, 0.5, 1)
-    place(name, "Panel", "1x3", x, -2.35, 0.5, 1)
+detail = "--details" in sys.argv
+if detail:
+    for side, name in enumerate(("Bowling", "Laser")):
+        start = side * 3.4 - 2.7
+        for i in range(3):
+            place(
+                name,
+                "Stairs" if side == 0 else "Slope",
+                f"1x{i+1}",
+                start + i,
+                1 - i * 0.5,
+                0.5,
+            )
+    for i, (kind, profile) in enumerate(
+        [
+            ("RoundPanel", "Curve"),
+            ("RoundPanel", "Corner"),
+            ("RoundPanel", "Inside"),
+            ("SlopedPanel", "Diagonal"),
+            ("SidePanel", "SlopedSide"),
+            ("SidePanel", "Quarter"),
+        ]
+    ):
+        place(
+            "Bowling" if i < 3 else "Laser",
+            kind,
+            profile,
+            (i - 2.5) * 1.17,
+            -3.05,
+            0.5,
+            2 if i in (0, 1, 3) else 3 if i == 4 else 0,
+        )
+else:
+    for name, x in [("Bowling", -1.62), ("Laser", 1.62)]:
+        place(name, "Block", "2x3", x - 0.5, 0.65, 0.5)
+        place(name, "Block", "1x3", x + 1, 0.65, 0.5, 2)
+        place(name, "HalfBlock", "1x3", x, -1.35, 0.5, 1)
+        place(name, "Panel", "1x3", x, -2.35, 0.5, 1)
 
 bpy.ops.mesh.primitive_plane_add(size=200, location=(0, 0, -0.005))
 floor = material("Armor")
@@ -96,13 +132,17 @@ light = bpy.context.object
 light.data.energy = 900
 light.data.shape = "DISK"
 light.data.size = 6
-bpy.ops.object.camera_add(location=(1.4, -10, 8))
+bpy.ops.object.camera_add(location=(-3.8, -10, 8.5) if detail else (1.4, -10, 8))
 camera = bpy.context.object
 camera.rotation_euler = (
-    (Vector((0, -0.33, 0.48)) - camera.location).to_track_quat("-Z", "Y").to_euler()
+    (Vector((0, -0.7 if detail else -0.33, 0.48)) - camera.location)
+    .to_track_quat("-Z", "Y")
+    .to_euler()
 )
 camera.data.type = "ORTHO"
-camera.data.ortho_scale = 8.15
+camera.data.ortho_scale = 10.0 if detail else 8.15
 scene.camera = camera
-scene.render.filepath = str(MOD.parent / "docs/floors.png")
+scene.render.filepath = str(
+    MOD.parent / ("docs/shapes.png" if detail else "docs/floors.png")
+)
 bpy.ops.render.render(write_still=True)

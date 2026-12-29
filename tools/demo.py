@@ -1,6 +1,7 @@
 """Build the offline carpet showroom from SE1's Empty World."""
 
 import argparse
+from shapes import PROFILES
 from pathlib import Path
 from shutil import copy2
 from xml.etree import ElementTree as ET
@@ -49,7 +50,7 @@ def platform(entities, size, number, owner):
         IsStatic="true",
         DisplayName="Arcade Carpets - " + size,
     )
-    pose(add(grid, "PositionAndOrientation"), 0, 0, 43 if number else 0)
+    pose(add(grid, "PositionAndOrientation"), 0, 0, 72 if number else 0)
     blocks = add(grid, "CubeBlocks")
 
     def place(subtype, x, y, z, color, forward="Forward"):
@@ -65,8 +66,8 @@ def platform(entities, size, number, owner):
     slate = (0.61, -0.45, -0.39)
     colors = [(0.075, 0.12, 0.43), (0.52, 0.05, 0.38)]
     for x in range(-18, 19):
-        for z in range(-12, 13):
-            edge = abs(x) == 18 or abs(z) == 12
+        for z in range(-23, 24):
+            edge = abs(x) == 18 or abs(z) == 23
             color = colors[int(z > 0)] if edge else slate
             if z == 0:
                 color = (0, -0.8, 0.22)
@@ -93,6 +94,47 @@ def platform(entities, size, number, owner):
             tile(1, 3, 5, 7, "Forward")
             tile(2, 3, 6, 7, "Backward")
             tile(1, 3, 5, 10, "Right")
+        # Center panels attach to vertical rails, not to the deck below.
+        start = -22 if row == 0 else 13
+
+        def rail(x, dz):
+            place(size + "BlockArmorBlock", x, 0, start + dz, slate)
+
+        for x, kind in [(-17, "CenterPanel"), (-5, "HalfCenterPanel")]:
+            for dx in range(11):
+                rail(x + dx, 0)
+                rail(x + dx, 6)
+            for dz, sizes in [
+                (1, [(1, 5), (2, 5), (3, 5), (5, 5)]),
+                (7, [(1, 3), (2, 3), (3, 3), (1, 1), (1, 2), (2, 2)]),
+            ]:
+                offset = 0
+                for w, d in sizes:
+                    place(
+                        f"ArcadeCarpets{pattern}{kind}{w}x{d}{size}",
+                        x + offset,
+                        0,
+                        start + dz,
+                        slate,
+                    )
+                    offset += w
+        profiles = [kind + key for kind, group in PROFILES.items() for key in group]
+        for i, profile in enumerate(profiles):
+            x = 7 + i % 9
+            dz = (i // 9) * 2
+            place(f"ArcadeCarpets{pattern}{profile}{size}", x, 0, start + dz, slate)
+            if profile.endswith("Inside"):
+                rail(x, dz + 1)
+        for col, kind in enumerate(("Slope", "Stairs")):
+            for run in (1, 2, 3):
+                x = 7 + 3 * col + run - 1
+                place(
+                    f"ArcadeCarpets{pattern}{kind}1x{run}{size}", x, 0, start + 6, slate
+                )
+                place(f"ArcadeCarpets{pattern}Block1x1{size}", x, 0, start + 5, slate)
+        for x, kind in [(14, "Panel"), (16, "HalfPanel")]:
+            place(f"ArcadeCarpets{pattern}{kind}2x2{size}", x, 0, start + 6, slate)
+
         # Attach the panels to the deck edges so players can fly underneath.
         for x in (-21, 19):
             place(f"ArcadeCarpets{pattern}Panel3x3{size}", x, -1, z + 4, slate)
@@ -111,8 +153,8 @@ def build(template, output):
     pilot = next(e for e in entities if e.get(TYPE) == "MyObjectBuilder_Character")
     entities.clear()
     entities.append(pilot)
-    pose(pilot.find("PositionAndOrientation"), 0, 49, 61, True)
-    pose(checkpoint.find("SpectatorPosition"), 0, 49, 61, True)
+    pose(pilot.find("PositionAndOrientation"), 0, 95, 98, True)
+    pose(checkpoint.find("SpectatorPosition"), 0, 95, 98, True)
     controlled = pilot.findtext("EntityId")
     owner = checkpoint.findtext("AllPlayersData/dictionary/item/Value/IdentityId")
     assert owner and controlled
@@ -123,7 +165,7 @@ def build(template, output):
         CameraController="Entity",
         CameraEntity=controlled,
         ControlledObject=controlled,
-        Description="Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. From left to right, compare blocks, half blocks, panels and half panels. Fly under the side panels to see their backs.",
+        Description="Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. Look along the outer rows for stairs, slopes, centered and curved panels. Fly under the side panels to see their backs.",
     )
     for key in checkpoint.findall("ControlledEntities/dictionary/item/Key"):
         key.text = controlled
