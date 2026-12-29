@@ -131,6 +131,13 @@ def dye(name):
         for x in (122, 389):
             star(d, x, 0, 29, 6, 0, *((PINK, YELLOW) if laser else (PURPLE, ORANGE)))
         canvas = canvas.transpose(Image.Transpose.ROTATE_90)
+    # Four star quarters meet at each grid vertex. Edge centers join in pairs.
+    outer, inner = (CYAN, GREEN) if laser else (YELLOW, ORANGE)
+    for _ in range(4):
+        d = ImageDraw.Draw(canvas)
+        star(d, -0.5, -0.5, 30, 8, 0, outer, inner, PINK)
+        star(d, 255.5, -0.5, 29, 6, 0, outer, PINK)
+        canvas = canvas.transpose(Image.Transpose.ROTATE_90)
     rgb = np.array(canvas, dtype=float)
     rng = np.random.default_rng(811)
     if not laser:

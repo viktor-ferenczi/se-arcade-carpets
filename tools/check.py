@@ -106,6 +106,10 @@ def edges(name):
             data = np.frombuffer(f.read(size * size * 4), "uint8").reshape(
                 size, size, 4
             )
+            if size == 512 and name.endswith("_cm"):
+                # The ring centers are shared by four corners or two edge halves.
+                for column in (0, size // 2):
+                    assert data[0, column, :3].max() > 100, (name, column)
             for k in range(4):
                 np.testing.assert_array_equal(data[0], np.rot90(data, k)[-1])
                 np.testing.assert_array_equal(data[0], np.rot90(data, k)[0, ::-1])
