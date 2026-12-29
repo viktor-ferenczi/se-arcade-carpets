@@ -19,6 +19,7 @@ TYPE = f"{{{XSI}}}type"
 PRINTS = ("Bowling", "Laser")
 KINDS = ("Block", "HalfBlock", "Panel", "HalfPanel")
 PLAYER = "76561198223054696"
+WORKSHOP_ID = 3865663058
 SECTOR = "SANDBOX_0_0_0_.sbs"
 
 
@@ -220,9 +221,10 @@ def build(template, output):
     mods = checkpoint.find("Mods")
     mods.clear()
     fields(
-        add(mods, "ModItem"),
-        Name="Arcade Carpets",
-        PublishedFileId=0,
+        add(mods, "ModItem", FriendlyName="Arcade Carpets"),
+        Name=f"{WORKSHOP_ID}.sbm",
+        PublishedFileId=WORKSHOP_ID,
+        PublishedServiceName="Steam",
         IsDependency="false",
     )
     config = ET.Element("MyObjectBuilder_WorldConfiguration")

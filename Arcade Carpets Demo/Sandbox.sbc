@@ -317,9 +317,10 @@
     <Requests />
   </Factions>
   <Mods>
-    <ModItem>
-      <Name>Arcade Carpets</Name>
-      <PublishedFileId>0</PublishedFileId>
+    <ModItem FriendlyName="Arcade Carpets">
+      <Name>3865663058.sbm</Name>
+      <PublishedFileId>3865663058</PublishedFileId>
+      <PublishedServiceName>Steam</PublishedServiceName>
       <IsDependency>false</IsDependency>
     </ModItem>
   </Mods>
