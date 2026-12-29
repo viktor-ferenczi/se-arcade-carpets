@@ -1,15 +1,14 @@
 [h1]Arcade Carpets Demo[/h1]
 
-Fly over two platforms in an Empty World and see every Arcade Carpets piece before you build. The small grid is closest to you. The large grid is just beyond it.
+Fly over two platforms in an Empty World and see every Arcade Carpets piece before you build. The small grid is closest to you. Both platforms are static, with a 5 m gap between them. Each shows all 72 pieces for its grid.
 
 [b]Required mod[/b] — [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058]Arcade Carpets[/url]
 
 [h2]Take a look around[/h2]
 [list]
-[*] Follow the [b]orange[/b] border for Bowling and the [b]cyan[/b] border for Laser.
-[*] From left to right, the two middle rows show full blocks, half-height blocks, panels and half-width panels.
-[*] Visit the outer rows for carpeted stairs, slopes, center panels and all the angled and curved shapes. Look for the 2×2 panels beside the stairs.
-[*] Look for the stars inside the rings. Some sit where four tiles meet, including pieces turned 90 degrees.
+[*] Compare [b]Bowling[/b] on the left (orange) with [b]Laser[/b] on the right (cyan). Both sides have the same layout.
+[*] Start with the sloped, side and rounded panels in the front rows. The center panels and half panels are in the middle.
+[*] At the back, walk up the slopes to a single 3×3 block or take the stairs to nine 1×1 blocks. Look for stars where the rotated tiles meet. The half-height blocks are beside the stairs.
 [*] Fly under the panels sticking out from the sides of each platform to see the print on the back.
 [/list]
 

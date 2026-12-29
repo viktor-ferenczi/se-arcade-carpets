@@ -1,18 +1,17 @@
 """Build the offline carpet showroom from SE1's Empty World."""
 
 import argparse
-from shapes import PROFILES
 from pathlib import Path
 from shutil import copy2
 from xml.etree import ElementTree as ET
 from xml.etree.ElementTree import SubElement as add
 
+from mounts import CONTENT
+from shapes import PROFILES
+
 ROOT = Path(__file__).resolve().parents[1]
 DEMO = ROOT / "Arcade Carpets Demo"
-EMPTY = (
-    Path.home()
-    / ".steam/steam/steamapps/common/SpaceEngineers/Content/CustomWorlds/Empty World"
-)
+EMPTY = CONTENT / "CustomWorlds/Empty World"
 XSI = "http://www.w3.org/2001/XMLSchema-instance"
 ET.register_namespace("xsi", XSI)
 TYPE = f"{{{XSI}}}type"
@@ -21,6 +20,14 @@ KINDS = ("Block", "HalfBlock", "Panel", "HalfPanel")
 PLAYER = "76561198223054696"
 WORKSHOP_ID = 3865663058
 SECTOR = "SANDBOX_0_0_0_.sbs"
+HALF_WIDTH = 12
+HALF_DEPTH = 9
+SMALL_Z = (HALF_DEPTH + 0.5) * (2.5 + 0.5) + 5
+SPAWN = (0, 46, 50)
+DESCRIPTION = (
+    "Two static platforms, small grid in front. Bowling is on the left in orange, Laser on the right in cyan. "
+    "Fly under the side panels, then try the slopes and stairs at the back."
+)
 
 
 def fields(node, **values):
@@ -51,7 +58,14 @@ def platform(entities, size, number, owner):
         IsStatic="true",
         DisplayName="Arcade Carpets - " + size,
     )
-    pose(add(grid, "PositionAndOrientation"), 0, 0, 72 if number else 0)
+    # Align deck surfaces and leave two large cells of open space between them.
+    small = size == "Small"
+    pose(
+        add(grid, "PositionAndOrientation"),
+        0,
+        -1 if small else 0,
+        SMALL_Z if small else 0,
+    )
     blocks = add(grid, "CubeBlocks")
 
     def place(subtype, x, y, z, color, forward="Forward"):
@@ -66,79 +80,71 @@ def platform(entities, size, number, owner):
 
     slate = (0.61, -0.45, -0.39)
     colors = [(0.075, 0.12, 0.43), (0.52, 0.05, 0.38)]
-    for x in range(-18, 19):
-        for z in range(-23, 24):
-            edge = abs(x) == 18 or abs(z) == 23
-            color = colors[int(z > 0)] if edge else slate
-            if z == 0:
+    armor = size + "BlockArmorBlock"
+    for x in range(-HALF_WIDTH, HALF_WIDTH + 1):
+        for z in range(-HALF_DEPTH, HALF_DEPTH + 1):
+            edge = abs(x) == HALF_WIDTH or abs(z) == HALF_DEPTH
+            color = colors[int(x > 0)] if edge else slate
+            if x == 0:
                 color = (0, -0.8, 0.22)
-            place(size + "BlockArmorBlock", x, -1, z, color)
+            place(armor, x, -1, z, color)
 
-    for row, pattern in enumerate(PRINTS):
-        z = -11 + 12 * row
-        for col, kind in enumerate(KINDS):
-            x = -17 + 9 * col
+    for bay, pattern in enumerate(PRINTS):
+        left = 1 if bay else 1 - HALF_WIDTH
 
-            def tile(w, d, i, j, orientation="Left"):
-                subtype = f"ArcadeCarpets{pattern}{kind}{w}x{d}{size}"
-                place(subtype, x + i, 0, z + j, slate, orientation)
+        def show(piece, dx, z, forward="Forward"):
+            place(
+                f"ArcadeCarpets{pattern}{piece}{size}", left + dx, 0, z, slate, forward
+            )
 
-            # Five-cell pieces fill an 11-cell run. The adjacent run turns
-            # three pieces through 90 degrees to expose any change of phase.
-            for w, j in [(1, 0), (2, 1), (3, 3), (5, 6)]:
-                tile(w, 5, 0, j)
-            tile(1, 1, 5, 0)
-            tile(1, 2, 6, 0)
-            tile(1, 3, 5, 1)
-            tile(2, 3, 5, 2)
-            tile(3, 3, 5, 4)
-            tile(1, 3, 5, 7, "Forward")
-            tile(2, 3, 6, 7, "Backward")
-            tile(1, 3, 5, 10, "Right")
-        # Center panels attach to vertical rails, not to the deck below.
-        start = -22 if row == 0 else 13
+        # Compare a single landing with nine rotated tiles at the same height.
+        show("Block3x3", 0, -8)
+        turns = ("Forward", "Right", "Backward", "Left")
+        for i in range(3):
+            for j in range(3):
+                show("Block1x1", 4 + i, -8 + j, turns[(i + j) % 4])
+            show(f"Slope1x{i + 1}", i, -5)
+            show(f"Stairs1x{i + 1}", 4 + i, -5)
+        show("HalfBlock3x3", 8, -8)
+        show("HalfBlock1x1", 9, -4)
 
-        def rail(x, dz):
-            place(size + "BlockArmorBlock", x, 0, start + dz, slate)
+        # Center panels need edge support even over a solid deck.
+        for dx in range(9):
+            place(armor, left + dx, 0, -1, slate)
+        show("CenterPanel3x3", 0, 0)
+        show("CenterPanel1x1", 4, 0)
+        show("HalfCenterPanel3x3", 6, 0)
+        show("HalfCenterPanel1x1", 8, 0)
+        show("HalfPanel3x3", 9, 0)
+        show("HalfPanel1x1", 8, 2)
 
-        for x, kind in [(-17, "CenterPanel"), (-5, "HalfCenterPanel")]:
-            for dx in range(11):
-                rail(x + dx, 0)
-                rail(x + dx, 6)
-            for dz, sizes in [
-                (1, [(1, 5), (2, 5), (3, 5), (5, 5)]),
-                (7, [(1, 3), (2, 3), (3, 3), (1, 1), (1, 2), (2, 2)]),
-            ]:
-                offset = 0
-                for w, d in sizes:
-                    place(
-                        f"ArcadeCarpets{pattern}{kind}{w}x{d}{size}",
-                        x + offset,
-                        0,
-                        start + dz,
-                        slate,
-                    )
-                    offset += w
-        profiles = [kind + key for kind, group in PROFILES.items() for key in group]
-        for i, profile in enumerate(profiles):
-            x = 7 + i % 9
-            dz = (i // 9) * 2
-            place(f"ArcadeCarpets{pattern}{profile}{size}", x, 0, start + dz, slate)
-            if profile.endswith("Inside"):
-                rail(x, dz + 1)
-        for col, kind in enumerate(("Slope", "Stairs")):
-            for run in (1, 2, 3):
-                x = 7 + 3 * col + run - 1
-                place(
-                    f"ArcadeCarpets{pattern}{kind}1x{run}{size}", x, 0, start + 6, slate
-                )
-                place(f"ArcadeCarpets{pattern}Block1x1{size}", x, 0, start + 5, slate)
-        for x, kind in [(14, "Panel"), (16, "HalfPanel")]:
-            place(f"ArcadeCarpets{pattern}{kind}2x2{size}", x, 0, start + 6, slate)
+        for dx, profile in zip((1, 4, 6, 9), PROFILES["RoundPanel"], strict=True):
+            show(
+                "RoundPanel" + profile,
+                dx,
+                4,
+                "Left" if profile == "Face" else "Forward",
+            )
+        for dx, profile in zip(range(0, 11, 2), PROFILES["SidePanel"], strict=True):
+            show(
+                "SidePanel" + profile,
+                dx,
+                6,
+                (
+                    "Forward"
+                    if profile == "Quarter"
+                    else "Left" if profile.endswith("Left") else "Right"
+                ),
+            )
+        for dx, profile in zip(
+            (0, 1, 3, 4, 6, 7, 9, 10), PROFILES["SlopedPanel"], strict=True
+        ):
+            show("SlopedPanel" + profile, dx, 8, "Backward")
 
-        # Attach the panels to the deck edges so players can fly underneath.
-        for x in (-21, 19):
-            place(f"ArcadeCarpets{pattern}Panel3x3{size}", x, -1, z + 4, slate)
+        # Leave both faces of each full-width panel accessible from space.
+        for span, z in ((3, -2), (1, 2)):
+            x = HALF_WIDTH + 1 if bay else -HALF_WIDTH - span
+            place(f"ArcadeCarpets{pattern}Panel{span}x{span}{size}", x, -1, z, slate)
 
 
 def save(root, path):
@@ -154,8 +160,8 @@ def build(template, output):
     pilot = next(e for e in entities if e.get(TYPE) == "MyObjectBuilder_Character")
     entities.clear()
     entities.append(pilot)
-    pose(pilot.find("PositionAndOrientation"), 0, 95, 98, True)
-    pose(checkpoint.find("SpectatorPosition"), 0, 95, 98, True)
+    pose(pilot.find("PositionAndOrientation"), *SPAWN, looking_down=True)
+    pose(checkpoint.find("SpectatorPosition"), *SPAWN, looking_down=True)
     controlled = pilot.findtext("EntityId")
     owner = checkpoint.findtext("AllPlayersData/dictionary/item/Value/IdentityId")
     assert owner and controlled
@@ -166,7 +172,7 @@ def build(template, output):
         CameraController="Entity",
         CameraEntity=controlled,
         ControlledObject=controlled,
-        Description="Small grid in front, large grid behind. Orange marks Bowling and cyan marks Laser. Look along the outer rows for stairs, slopes, centered and curved panels. Fly under the side panels to see their backs.",
+        Description=DESCRIPTION,
     )
     for key in checkpoint.findall("ControlledEntities/dictionary/item/Key"):
         key.text = controlled

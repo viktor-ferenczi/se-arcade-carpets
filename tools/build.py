@@ -8,8 +8,8 @@ from mounts import mounts
 import re
 from prints import ROOT, textures, icon
 
-SIZES = [(1, 1), (1, 2), (1, 3), (2, 3), (3, 3), (1, 5), (2, 5), (3, 5), (5, 5)]
-PANEL_SIZES = SIZES[:3] + [(2, 2)] + SIZES[3:]
+FLAT_SIZES = [(1, 1), (3, 3)]
+RAMP_SIZES = [(1, 1), (1, 2), (1, 3)]
 KINDS = {
     "Block": 1,
     "HalfBlock": 0.5,
@@ -28,11 +28,7 @@ def piece_options(kind):
         for profile, label in PROFILES[kind].items():
             yield profile, label, 1, 1
         return
-    sizes = (
-        SIZES[:3]
-        if kind in ("Slope", "Stairs")
-        else PANEL_SIZES if "Panel" in kind else SIZES
-    )
+    sizes = RAMP_SIZES if kind in ("Slope", "Stairs") else FLAT_SIZES
     for w, d in sizes:
         label = f"{w}x{d}"
         yield label, label, w, d

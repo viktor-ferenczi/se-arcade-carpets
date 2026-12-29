@@ -1,7 +1,7 @@
 """Check the committed world against the mod's block definitions."""
 
 import xml.etree.ElementTree as ET
-from demo import DEMO, ROOT, SECTOR, TYPE
+from demo import DEMO, DESCRIPTION, ROOT, SECTOR, TYPE
 
 
 def check_grid(grid, definitions):
@@ -29,15 +29,13 @@ def check_grid(grid, definitions):
     assert placed == {
         k for k, v in definitions.items() if v.findtext("CubeSize") == size
     }
+    deck = {(x, z) for (x, y, z), name in occupied.items() if y == -1 and name == armor}
+    assert deck == {(x, z) for x in range(-12, 13) for z in range(-9, 10)}
     for (x, y, z), name in occupied.items():
         if y == 0:
             assert occupied[x, -1, z] == armor
         elif name != armor:
-            assert (
-                y == -1
-                and "Panel" in name
-                and occupied[18 if x > 0 else -18, -1, z] == armor
-            )
+            assert y == -1 and "Panel" in name
     for block in grid.find("CubeBlocks"):
         name = block.findtext("SubtypeName")
         if name == armor:
@@ -51,14 +49,25 @@ def check_grid(grid, definitions):
         if y == -1:
             assert block.find("BlockOrientation").get("Forward") == "Forward"
             assert ("Left" if x > 0 else "Right") in sides, name
+            width = int(definitions[name].find("Size").get("x"))
+            assert (x - 1 if x > 0 else x + width, z) in deck, name
         elif "Bottom" not in sides:
             assert block.find("BlockOrientation").get("Forward") == "Forward"
             assert ("Front" in sides and occupied.get((x, y, z - 1)) == armor) or (
                 "Back" in sides and occupied.get((x, y, z + 1)) == armor
             ), name
+    pose = grid.find("PositionAndOrientation")
+    assert float(pose.find("Forward").get("z")) == -1
+    assert float(pose.find("Up").get("y")) == 1
+    position = pose.find("Position")
+    cell = 2.5 if size == "Large" else 0.5
+    assert float(position.get("y")) - cell / 2 == -1.25
+    center = float(position.get("z"))
+    zs = [z for x, y, z in occupied]
     print(
         f"PASS {size}: {len(placed)} variants, {len(occupied)} unique cells, no overlaps, all pieces supported"
     )
+    return center + (min(zs) - 0.5) * cell, center + (max(zs) + 0.5) * cell
 
 
 def main():
@@ -72,6 +81,8 @@ def main():
     for doc in (config, checkpoint):
         assert doc.findtext("Settings/GameMode") == "Creative"
         assert doc.findtext("Settings/OnlineMode") == "OFFLINE"
+        assert doc.findtext("Settings/AutoSaveInMinutes") == "0"
+        assert doc.findtext("Settings/StationVoxelSupport") == "false"
         (item,) = doc.findall("Mods/ModItem")
         assert item.get("FriendlyName") == "Arcade Carpets"
         assert item.findtext("Name") == "3865663058.sbm"
@@ -88,8 +99,16 @@ def main():
     )
     assert pilot.findtext("JetpackEnabled") == "true"
     assert {g.findtext("GridSizeEnum") for g in (large, small)} == {"Large", "Small"}
-    for grid in (large, small):
-        check_grid(grid, definitions)
+    assert checkpoint.findtext("Description") == DESCRIPTION
+    assert (
+        checkpoint.find("SpectatorPosition/Position").attrib
+        == pilot.find("PositionAndOrientation/Position").attrib
+    )
+    bounds = {
+        g.findtext("GridSizeEnum"): check_grid(g, definitions) for g in (large, small)
+    }
+    assert bounds["Small"][0] - bounds["Large"][1] == 5
+    print("PASS static platforms with level decks and a 5 m gap")
     primary = {
         g.find("Blocks/Block").get("Subtype")
         for g in mod.findall("BlockVariantGroups/BlockVariantGroup")

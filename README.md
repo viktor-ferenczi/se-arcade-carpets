@@ -4,7 +4,7 @@ Two original carpet prints for Space Engineers 1. Bowling has speckled rings and
 
 ![Bowling on the left and Laser on the right, with full blocks, half blocks and panels](docs/floors.png)
 
-The Blender preview uses the shipped meshes and color maps. Each top platform joins a 2×3 block to a 1×3 block turned 180°. The steps are 1×3 half blocks and panels turned 90°. The blue-gray paint and lighting are illustrative.
+The Blender preview uses the shipped meshes and color maps. Each platform uses one 3×3 block. The steps show 1×1 half blocks and panels turned in different directions. The blue-gray paint and lighting are illustrative.
 
 ## Install and build
 
@@ -17,15 +17,7 @@ All dimensions are in grid cells. Both prints support large and small grids. Hal
 | Block or full panel | Half-panel coverage | Cells reserved for a half panel |
 | --- | --- | --- |
 | 1×1 | ½×1 | 1×1 |
-| 1×2 | ½×2 | 1×2 |
-| 1×3 | ½×3 | 1×3 |
-| 2×2 (panels only) | 1×2 | 1×2 |
-| 2×3 | 1×3 | 1×3 |
 | 3×3 | 1½×3 | 2×3 |
-| 1×5 | ½×5 | 1×5 |
-| 2×5 | 1×5 | 1×5 |
-| 3×5 | 1½×5 | 2×5 |
-| 5×5 | 2½×5 | 3×5 |
 
 | Piece | Coverage | Carpet |
 | --- | --- | --- |
@@ -39,11 +31,11 @@ All dimensions are in grid cells. Both prints support large and small grids. Hal
 
 ![Bowling stairs, Laser slopes and a selection of curved and angled panels](docs/shapes.png)
 
-Each print has 82 pieces on each grid. The 22 light armor panel shapes include four flat profiles, six side and quarter panels, eight sloped panels and four rounded panels. Each flat profile comes in ten sizes. A single 5×5 panel can replace 25 one-cell panels.
+Each print has 36 pieces on each grid. The 22 light armor panel shapes include four flat profiles, six side and quarter panels, eight sloped panels and four rounded panels. Each flat profile comes in two sizes. A single 3×3 panel can replace nine one-cell panels.
 
 The sides and underside of each solid block use the game's paintable light armor panel material. Paint leaves the carpet colors intact. Each pattern repeats once per grid cell and lines up across quarter turns. Place matching prints at the same height.
 
-A 3×5 half panel covers 1½×5 cells. SE reserves the full 2×5 bounding box, so another panel cannot occupy the unused half cell. A 2×2, 2×3 or 2×5 half panel has the same footprint as a 1×2, 1×3 or 1×5 panel.
+A 3×3 half panel covers 1½×3 cells. SE reserves the full 2×3 bounding box, so another panel cannot occupy the unused half cell.
 
 ## Mounting and air pressure
 
@@ -53,7 +45,11 @@ Full blocks seal all six sides. Half blocks seal their base. Slopes and stairs s
 
 ## Arcade Carpets Demo
 
-Subscribe to [Arcade Carpets Demo on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865664690) or use the [demo save](Arcade%20Carpets%20Demo) in this repository. The world starts in offline Creative mode and loads the [Arcade Carpets mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058). The two platforms show all 328 variants. The outer rows hold the stairs, slopes, center panels and shaped panels. The panels at the edges let you inspect both faces from space.
+Subscribe to [Arcade Carpets Demo on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865664690) or use the [demo save](Arcade%20Carpets%20Demo) in this repository. The world starts in offline Creative mode and loads the [Arcade Carpets mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3865663058). Both platforms are static, with level decks and a 5 m gap between them. The small grid is closest to the starting position. Each 25×19 deck shows all 72 variants for its grid.
+
+From spawn, Bowling is on the left in orange and Laser is on the right in cyan. The front rows show sloped, side and rounded panels. Center and half panels sit in the middle. At the back, the slopes lead to a single 3×3 block and the stairs lead to nine rotated 1×1 blocks. Fly under the panels along the outer edges to see both faces.
+
+![Blender view of the large grid with matching Bowling and Laser displays](docs/demo.png)
 
 The demo puts all 22 groups on three character toolbar pages. Bowling starts at slot 1 and Laser at slot 5. Slot 9 on page 1 holds light armor.
 
@@ -63,15 +59,13 @@ The demo puts all 22 groups on three character toolbar pages. Bowling starts at 
 | 2 | 1–4 | 5–8 | Center panels, half center panels, slopes, stairs |
 | 3 | 1–3 | 5–7 | Side panels, sloped panels, round panels |
 
-![Carpeted slopes and curved panels on the demo platform](Arcade%20Carpets%20Demo/thumb.jpg)
-
 To generate a fresh demo without the published world ID, run `python3 tools/demo.py` with a new output directory. Run `python3 tools/check_demo.py` to check the committed save.
 
 The Workshop descriptions for the [mod](SteamDescription.txt) and [demo world](SteamDemoDescription.txt) link to each other.
 
 ## Regenerate the mod on Linux
 
-The game loads the files in `Mod` directly. Rebuilding reads the installed game’s armor and panel definitions. Set `SE_CONTENT` to the game’s `Content` folder for a nonstandard Steam installation. You also need Python 3, NumPy, Pillow, DejaVu Sans Bold and the same [Forma CLI revision](https://github.com/Maathony/forma-rust-blender-/tree/afa9ca56b33616542f741b6ebda256ad27cc92d1) used for Arcade Games.
+The game loads the files in `Mod` directly. Rebuilding reads the installed game’s armor and panel definitions. Set `SE_CONTENT` to the game’s `Content` folder for a nonstandard Steam installation. You also need Python 3.10 or later, NumPy, Pillow, DejaVu Sans Bold and the same [Forma CLI revision](https://github.com/Maathony/forma-rust-blender-/tree/afa9ca56b33616542f741b6ebda256ad27cc92d1) used for Arcade Games.
 
 ```sh
 cargo install --git https://github.com/Maathony/forma-rust-blender- --rev afa9ca56b33616542f741b6ebda256ad27cc92d1 --locked forma-cli
